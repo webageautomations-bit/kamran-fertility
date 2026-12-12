@@ -1,0 +1,48 @@
+media:
+  input: public/assets
+  output: /assets
+
+content:
+  - name: resources
+    label: Resources
+    type: collection
+    path: src/content/resources
+    format: yaml-frontmatter
+    filename: "{primary}.md"
+    view:
+      fields: [title, publishDate]
+      primary: title
+      sort: [publishDate, title]
+      default:
+        sort: publishDate
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: publishDate
+        label: Publish date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: category
+        label: Category
+        type: string
+        required: true
+      - name: readingTime
+        label: Reading time
+        type: string
+        description: e.g. "8 min read"
+      - name: cover
+        label: Cover image
+        type: image
+        required: true
+      - name: body
+        label: Body
+        type: rich-text
