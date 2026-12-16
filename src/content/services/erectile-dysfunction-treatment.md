@@ -1,7 +1,7 @@
 ---
 title: "Erectile Dysfunction Treatment in Lahore | Dr. Kamran Saleem"
 description: "Erectile dysfunction treatment in Lahore with Dr. Kamran Saleem. Private consultation to find the cause and discuss options in DHA, Gulberg or Shalamar."
-slug: "fertility-treatment/erectile-dysfunction-treatment-cms"
+slug: "fertility-treatment/erectile-dysfunction-treatment"
 breadcrumbLabel: "Erectile Dysfunction Treatment"
 eyebrow: "Male sexual health · Private · Lahore"
 h1: "Erectile Dysfunction Treatment in Lahore"
