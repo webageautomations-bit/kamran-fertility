@@ -1,0 +1,42 @@
+---
+// CMS-driven service pages. Each entry in the `services` content collection
+// renders through the shared ServiceLanding template at /services/<slug>.
+// Hand-built pages that share a path (e.g. the flagship IVF/ICSI/IUI .astro
+// files) take precedence over this catch-all, so they are untouched.
+import ServiceLanding from "../../components/ServiceLanding.astro";
+import { getCollection, render } from "astro:content";
+
+export async function getStaticPaths() {
+  const items = await getCollection("services", ({ data }) => !data.draft);
+  return items.map((item) => ({ params: { slug: item.data.slug }, props: { item } }));
+}
+
+const { item } = Astro.props;
+const { Content } = await render(item);
+const d = item.data;
+const stats = (d.stats ?? []).map((s) => [s.value, s.label] as [string, string]);
+---
+
+<ServiceLanding
+  slug={d.slug}
+  title={d.title}
+  description={d.description}
+  breadcrumbLabel={d.breadcrumbLabel}
+  eyebrow={d.eyebrow}
+  h1={d.h1}
+  lead={d.lead}
+  sub={d.sub}
+  badges={d.badges}
+  stats={stats}
+  faqs={d.faqs}
+  urdu={d.urdu}
+  reviewed={d.reviewed}
+  reviewedLabel={d.reviewedLabel}
+  aboutName={d.aboutName}
+  ctaHeading={d.ctaHeading}
+  ctaBody={d.ctaBody}
+  related={d.related}
+  waText={d.waText}
+>
+  <Content />
+</ServiceLanding>

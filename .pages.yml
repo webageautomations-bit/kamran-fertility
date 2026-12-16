@@ -46,3 +46,130 @@ content:
       - name: body
         label: Body
         type: rich-text
+
+  - name: services
+    label: Services
+    type: collection
+    path: src/content/services
+    format: yaml-frontmatter
+    filename: "{fields.slug}.md"
+    view:
+      fields: [breadcrumbLabel, slug]
+      primary: breadcrumbLabel
+      sort: [breadcrumbLabel]
+    fields:
+      - name: breadcrumbLabel
+        label: Page name
+        type: string
+        required: true
+        description: Short name shown in menus and breadcrumbs, e.g. "Erectile Dysfunction Treatment"
+      - name: slug
+        label: URL path
+        type: string
+        required: true
+        description: "Lowercase with hyphens, no spaces. Full path under /services/, e.g. fertility-treatment/pcos-treatment"
+      - name: title
+        label: SEO title
+        type: string
+        required: true
+        description: The browser-tab and Google title
+      - name: description
+        label: Meta description
+        type: text
+        required: true
+        description: One or two sentences for Google search results
+      - name: eyebrow
+        label: Hero kicker
+        type: string
+        description: Small label above the headline, e.g. "Male sexual health · Private · Lahore"
+      - name: h1
+        label: Hero headline
+        type: string
+        required: true
+      - name: lead
+        label: Hero one-liner
+        type: string
+        description: Short italic line under the headline
+      - name: sub
+        label: Hero paragraph
+        type: text
+      - name: badges
+        label: Hero badges
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: Icon
+            type: select
+            options:
+              values: [lock, award, pin, heart, shield, clock, user, stethoscope, flask]
+          - name: label
+            label: Label
+            type: string
+      - name: stats
+        label: Stats bar
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Value
+            type: string
+            description: e.g. "25 yrs"
+          - name: label
+            label: Label
+            type: string
+      - name: body
+        label: Page content
+        type: rich-text
+        description: The main article. Use headings, lists, tables and links freely.
+      - name: faqs
+        label: FAQs
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: urdu
+        label: Urdu summary
+        type: text
+        description: Optional short summary in Urdu, shown under the FAQs
+      - name: related
+        label: Related links
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Label
+            type: string
+          - name: href
+            label: URL
+            type: string
+      - name: ctaHeading
+        label: Closing heading
+        type: string
+      - name: ctaBody
+        label: Closing text
+        type: text
+      - name: waText
+        label: WhatsApp message
+        type: text
+        description: Pre-filled message when a visitor taps "Book a Consultation"
+      - name: aboutName
+        label: Condition name (SEO)
+        type: string
+        description: Optional, e.g. "Erectile dysfunction" — used for search engines
+      - name: reviewed
+        label: Reviewed date
+        type: string
+        description: ISO format, e.g. 2026-11-20
+      - name: reviewedLabel
+        label: Reviewed date (shown)
+        type: string
+        description: e.g. "November 20, 2026"
+      - name: draft
+        label: Draft (hide from site)
+        type: boolean
