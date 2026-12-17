@@ -6,6 +6,7 @@ description: >-
   Lahore.
 publishDate: 2026-12-17
 category: Male Infertility
+readingTime: "\"6 min read\""
 cover: /assets/couple-trying-to-conceive-erectile-dysfunction-cover.webp
 ---
 If erection problems make intercourse difficult, **you can often still have a baby**. Erectile dysfunction (ED) affects erections. It does not by itself mean that sperm are unhealthy. Couples trying to conceive with erectile dysfunction can treat the erection problem, use intrauterine insemination (IUI), or move to other treatments when tests show a need.
