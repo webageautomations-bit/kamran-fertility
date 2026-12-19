@@ -6,7 +6,7 @@ description: >-
 publishDate: 2026-10-29
 category: Fertility Treatment
 readingTime: 13 min read
-cover: /assets/fertility-guide-lahore-hero (1).png
+cover: /assets/fertility-guide-lahore-hero (2).png
 ---
 **Written by:** Medical Content Team, Kamran Fertility Clinic  
 **Medically reviewed by:** [Dr. Kamran Saleem](/dr-kamran-saleem) (MBBS; Diploma in Genito-Urinary Medicine & Venereology, University of Liverpool)  
