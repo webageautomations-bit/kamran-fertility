@@ -1,355 +1,301 @@
 ---
-title: "Fertility Treatment Cost Comparison in Lahore: IUI, IVF, ICSI, Tests & Hidden Charges"
-description: "Compare IUI, IVF and ICSI costs in Lahore, plus tests, medicines, freezing and hidden charges. Learn how to compare fertility quotations before you book."
+title: " Fertility Treatment Cost in Lahore (2026): IUI, IVF, ICSI"
+description: " IUI, IVF and ICSI cost in Lahore: price ranges in PKR, what a quote should include, hidden charges and how to compare clinics. Ask Dr. Kamran Saleem."
 publishDate: 2026-11-05
 category: IVF Treatment
 readingTime: 14 min read
-cover: /assets/fertility-treatment-cost-comparison-in-lahore.jpg
+cover: /assets/fertility-treatment-cost-in-lahore-2026.png
 ---
+# Fertility Treatment Cost in Lahore (2026): IUI, IVF and ICSI Price Guide
 
-## Fertility Treatment Cost Comparison in Lahore: IUI, IVF, ICSI, Tests & Hidden Charges
+*By Dr. Kamran Saleem, MBBS, Diploma in Genito-Urinary Medicine and Venereology (University of Liverpool, UK). Published 5 November 2026. Updated December 2026. Market price references last checked December 2026.*
 
-Fertility treatment costs in Lahore vary because the right treatment depends on the cause of infertility, male and female assessment findings, medicines, monitoring requirements, and whether advanced laboratory procedures such as ICSI, embryo freezing or genetic testing are needed.
+Fertility treatment in Lahore can cost a few thousand rupees for a first consultation and close to a million for one IVF cycle. The price on a poster is rarely the price you pay. Medicines, scans, freezing and laboratory steps are often billed separately.
 
-This guide helps you compare **complete fertility treatment quotations, not just advertised package prices**. It explains the difference between IUI, IVF and ICSI cost structures, identifies common hidden charges, and gives you the exact questions to ask before starting treatment.
+This guide gives published price ranges for IUI, IVF and ICSI, explains what each quote should include, and lists the extra charges couples often miss. It also gives you a worksheet to compare two clinics fairly. I am Dr. Kamran Saleem, and I review reports and quotations for couples at Kamran Fertility Clinic in Lahore.
 
-The World Health Organization defines infertility as the failure to achieve pregnancy after 12 months or more of regular unprotected sexual intercourse. It can involve male factors, female factors, both partners, or remain unexplained.
+> **Quick answer:** Published Pakistani price lists show about PKR 45,000 to 75,000 for one IUI cycle and PKR 830,000 to 970,000 for one IVF cycle. ICSI is a laboratory step within IVF, not a cheaper alternative. These are market references, not our fees. Medicines, freezing and tests can add to the total, so ask for an itemised written quote.
 
-## Quick Answer: What Does Fertility Treatment Cost in Lahore?
+[Fertility treatment cost in Lahore 2026: published price ranges in PKR for consultation, semen analysis, AMH, IUI, ICSI and IVF](https://claude.ai/assets/fertility-treatment-cost-in-lahore-2026.png "Fertility Treatment Cost in Lahore (2026): Published Price Ranges")
 
-As a general market reference, these are the indicative price ranges published for Pakistan:
+## Table of Contents
 
-| Service | Indicative range (PKR) |
-|---|---|
-| Fertility consultation | 1,000 – 5,000 |
-| IUI | 45,000 – 75,000 per cycle |
-| ICSI | 750,000 – 850,000 per cycle |
-| IVF | 830,000 – 970,000 per cycle |
-| Stimulation injections (often extra) | 50,000 – 150,000 |
+\[TOC\]
 
-Source: [Marham's Pakistan price table](https://www.marham.pk/all-services/infertility-treatment/okara/area-okara), checked November 2026. These are national market references, not fixed clinic prices and not Kamran Fertility Clinic fees.
+## How much does fertility treatment cost in Lahore?
 
-The final cost can be higher or lower depending on whether the quoted price includes:
+**Published price lists put an IUI cycle at about PKR 45,000 to 75,000 and an IVF cycle at about PKR 830,000 to 970,000.** Tests and consultations cost far less. The table shows the main reference points.
 
-* Fertility medicines and injections
-* Blood tests and ultrasound monitoring
-* Egg retrieval and laboratory fees
-* ICSI
-* Embryo freezing and storage
-* Frozen embryo transfer
-* Follow-up consultations and pregnancy testing
+| Service | Published range (PKR) |
+| ------------------------------------ | --------------------- |
+| Fertility consultation | 1,000 to 5,000 |
+| Semen analysis | 2,100 to 3,000 |
+| AMH test (egg reserve) | 4,550 to 5,760 |
+| IUI, per cycle | 45,000 to 75,000 |
+| ICSI, per cycle | 750,000 to 850,000 |
+| IVF, per cycle | 830,000 to 970,000 |
+| Stimulation injections (often extra) | 50,000 to 150,000 |
 
-Public Pakistani cost references note that stimulation injections alone may add roughly PKR 50,000–150,000 in some IVF settings, which is why you should always request an **itemised written estimate**.
+These figures come from [Marham's price table for Pakistan](https://www.marham.pk/all-services/infertility-treatment/okara/area-okara), checked December 2026. They are national market references. They are not the fees of Kamran Fertility Clinic, and no clinic can quote you honestly before it has reviewed your reports.
 
-## IUI vs IVF vs ICSI: Cost Structure Comparison
+Real totals vary a lot. A couple who spoke to [Dawn in 2025](https://www.dawn.com/news/1910153) said they paid Rs800,000 in total for IVF with ICSI at a well-known Lahore clinic. That is one account, and it sits a little below the published IVF range.
 
-IUI, IVF and ICSI are not interchangeable treatments. They are used for different clinical situations and involve different levels of monitoring, laboratory work, medication and cost.
+At our clinic, every consultation is a paid medical consultation. The fee appears in the booking calendar before you confirm.
 
-| Cost component | IUI | IVF | ICSI |
-|---|---|---|---|
-| Fertility consultation | Usually required | Usually required | Usually required |
-| Fertility tests | Often required | Often required | Often required |
-| Ovulation monitoring | Often required | Required | Required |
-| Fertility medicines | May be required | Usually a major cost | Usually a major cost |
-| Sperm preparation | Required | Required | Required |
-| Egg retrieval | No | Yes | Yes |
-| Laboratory fertilisation | No | Conventional IVF | Single-sperm injection |
-| Embryo culture | No | Yes | Yes |
-| Embryo transfer | No | Yes | Yes |
-| Embryo freezing | Optional | Optional | Optional |
-| PGT | Rarely applicable | Optional, case-specific | Optional, case-specific |
-| General cost level | Lower | Higher | Higher, or additional to IVF |
+## What decides the final cost of fertility treatment?
 
-IUI is usually the least expensive assisted conception option, but it is not automatically the best first step. IVF may be more appropriate for certain tubal, ovarian, age-related or unexplained fertility situations. ICSI is a laboratory technique used within IVF and may be considered when specific male-factor or fertilisation issues are present.
+**Six things move the total: the cause, your age and egg reserve, medicines, the number of cycles, laboratory add-ons, and monitoring.**
 
-Learn more about each option: [IUI treatment](https://www.kamranfertility.com/services/fertility-treatment/iui), [IVF treatment](https://www.kamranfertility.com/services/fertility-treatment/ivf) and [ICSI treatment](https://www.kamranfertility.com/services/fertility-treatment/icsi). For a deeper look at pricing, read our guide to **[IVF treatment cost in Pakistan in 2026](https://www.kamranfertility.com/resources/ivf-treatment-cost-in-pakistan)**.
+[Six factors that change fertility treatment cost in Lahore: cause, age, medicines, cycles, laboratory add-ons and monitoring](https://claude.ai/assets/factors-affecting-fertility-treatment-cost-lahore.png "Six Things That Change Your Total Cost")
 
-## What Affects Fertility Treatment Cost in Lahore?
+### The cause of infertility
 
-### 1. Cause of infertility
+Two couples with the same age can need very different plans. Blocked tubes, irregular ovulation, a low sperm count and unexplained infertility each lead to a different path. A full [fertility test for couples](https://www.kamranfertility.com/resources/fertility-test-for-couples) usually comes before any price can be fixed.
 
-The cause of infertility strongly affects the treatment pathway and total cost.
+### Age and egg reserve
 
-A couple with irregular ovulation may begin with assessment and ovulation support. A couple with severely low sperm count, previous fertilisation failure, blocked fallopian tubes or repeated unsuccessful treatment may require a different approach.
+Age does not set a price. It changes the plan and the odds. Doctors often check AMH, a hormone that reflects egg reserve, and read it with age and scan findings. A low AMH does not mean IVF is the only option. Our guide to the [hormone tests women need for fertility](https://www.kamranfertility.com/resources/hormone-test--for-fertility) explains what each result means.
 
-Cost may increase when treatment requires:
+### Medicines
 
-* Repeat semen analysis
-* Hormonal testing
-* Ultrasound monitoring
-* [Ovulation induction](https://www.kamranfertility.com/services/fertility-treatment/ovulation-induction)
-* IUI cycles
-* IVF
-* ICSI
-* Embryo freezing
-* [Frozen embryo transfer](https://www.kamranfertility.com/services/fertility-treatment/fet)
-* [PGT](https://www.kamranfertility.com/services/fertility-treatment/pgt)
-* Donor treatment or surgical sperm retrieval, where clinically relevant
+Stimulation injections can be one of the largest variable costs. Some packages include them. Others bill them separately. The dose also depends on how your ovaries respond.
 
-NICE guidance emphasises assessing possible causes of fertility problems and tailoring management to the individual clinical situation.
+### The number of cycles
 
-### 2. Male and female fertility assessment
+Some couples conceive in the first cycle. Others need more than one attempt. Ask the clinic what a realistic total looks like, and what would change the plan after a failed cycle. No ethical clinic can promise a pregnancy.
 
-Fertility difficulties can involve either partner. A [semen analysis](https://www.kamranfertility.com/services/assessment/semen-analysis) is often an early male fertility investigation because it evaluates sperm concentration, motility, morphology and other semen characteristics.
+### Laboratory add-ons
 
-NICE guidance recommends comparing semen analysis results with WHO reference values and considering further male assessment when results are abnormal.
+ICSI, embryo freezing, storage and embryo genetic testing (called [PGT](https://www.kamranfertility.com/services/fertility-treatment/pgt)) are often priced on top of the base cycle.
 
-Explore the assessment services that shape your treatment plan:
+## How much does IUI cost in Lahore?
 
-* [Male fertility assessment](https://www.kamranfertility.com/services/assessment/male-fertility-test)
-* [Male infertility treatment](https://www.kamranfertility.com/services/fertility-treatment/male-infertility)
-* [Female fertility assessment](https://www.kamranfertility.com/services/assessment/female-fertility-assessment)
-* [Hormonal analysis](https://www.kamranfertility.com/services/assessment/hormonal-analysis)
+**Published references put IUI at about PKR 45,000 to 75,000 per cycle.** The range depends on whether the price includes medicines, ultrasound monitoring and sperm preparation.
 
-### 3. Age, AMH and ovarian reserve
+IUI means intrauterine insemination. The laboratory prepares a semen sample, and the doctor places selected sperm inside the uterus around ovulation. Fertilisation happens in the body, so there is no egg collection.
 
-Age does not create a fixed price, but it can influence the treatment plan. Ovarian reserve testing, including AMH where clinically appropriate, may help guide treatment decisions.
+Before you book, ask four questions:
 
-A low AMH result does not automatically mean pregnancy is impossible or that IVF is necessary. AMH should be interpreted alongside age, menstrual history, ultrasound findings, previous ovarian response and reproductive goals.
+1. Does the price include ovulation-induction medicines?
+2. How many scans are included?
+3. Is sperm preparation included?
+4. How many IUI cycles are reasonable before we review the plan?
 
-If irregular ovulation or PCOS is part of the picture, see our guide to [PCOS and fertility](https://www.kamranfertility.com/resources/pcos-and-fertility) and the [ovulation induction and PCOS service](https://www.kamranfertility.com/services/fertility-treatment/ovulation-induction).
+Read our [IUI treatment page](https://www.kamranfertility.com/services/fertility-treatment/iui) for the procedure, or the detailed [IUI treatment cost guide for Pakistan](https://www.kamranfertility.com/resources/iui-treatment-cost-in-pakistan). If irregular ovulation is the main issue, [ovulation induction and PCOS care](https://www.kamranfertility.com/services/fertility-treatment/ovulation-induction) may come first.
 
-### 4. Fertility medicines and injections
+## How much does IVF cost in Lahore?
 
-Medicines can be one of the largest variable costs in fertility treatment. Some clinics include them in an IVF package, while others bill them separately.
+**Published references put IVF at about PKR 830,000 to 970,000 per cycle, and the final bill can be higher.** Injections, freezing, genetic testing and repeat cycles are the usual reasons.
 
-Ask whether the quotation includes:
+IVF means eggs are collected, fertilised in the laboratory, grown for a few days, and transferred to the uterus as an embryo. In Lahore, many people call this a test tube baby. The treatment is the same. Our guide to [test tube baby cost in Lahore](https://www.kamranfertility.com/resources/test-tube-baby-cost-in-lahore) uses that term, and the wider [IVF treatment cost in Pakistan](https://www.kamranfertility.com/resources/ivf-treatment-cost-in-pakistan) guide compares prices across the country.
 
-* Ovarian stimulation injections
-* Trigger medication
-* Luteal-phase support
-* Blood tests
-* Ultrasound monitoring
-* Medication adjustments if ovarian response is higher or lower than expected
+[Six stages of one IVF cycle and the costs that arise at each stage](https://claude.ai/assets/ivf-cycle-cost-stages.png "Where the Money Goes in One IVF Cycle")
 
-Do not assume that an "IVF package" includes medicines. Always ask for a breakdown of medication costs, brands, doses and expected duration.
+A package may include monitoring, egg retrieval, laboratory fertilisation, embryo culture and a fresh transfer. These are often charged separately:
 
-### 5. Number of cycles
+- Stimulation injections
+- ICSI
+- Embryo freezing and yearly storage
+- Frozen embryo transfer
+- Embryo genetic testing
+- Anaesthesia
 
-Some patients conceive after IUI or one IVF cycle. Others require more than one attempt. Before starting treatment, ask the clinic to explain:
+For the full process, read [IVF treatment in Lahore](https://www.kamranfertility.com/resources/ivf-treatment-in-lahore) and our [IVF preparation guide](https://www.kamranfertility.com/resources/ivf-prepration-in-lahore). The [IVF treatment service page](https://www.kamranfertility.com/services/fertility-treatment/ivf) explains how we plan a cycle.
 
-* What happens if the first cycle is unsuccessful?
-* What are the options after a failed IUI or IVF cycle?
-* Whether previous reports can reduce repeat testing?
-* What clinical findings would change the treatment plan?
-* What the realistic financial implications of multiple cycles may be?
+## Is ICSI an extra cost on top of IVF?
 
-No ethical fertility clinic can guarantee pregnancy or a live birth.
+**It can be. ICSI is not a separate treatment from IVF.** It is a laboratory step in which one sperm is injected directly into one egg.
 
-## IUI Cost in Lahore: What Should Be Included?
+Some clinics include ICSI in the IVF package. Others add it as a line item. That is why a quote for "ICSI" and a quote for "IVF" cannot be compared without asking what each contains. Do not add the two published ranges together.
 
-IUI, or intrauterine insemination, involves preparing a semen sample and placing selected sperm into the uterus around the time of ovulation. It is generally less complex than IVF because fertilisation occurs inside the body.
+[Comparison of IUI, IVF and ICSI: what happens, and when each is often discussed](https://claude.ai/assets/iui-vs-ivf-vs-icsi-differences.png "IUI vs IVF vs ICSI: What Each Treatment Involves")
 
-Public market references commonly place IUI at approximately **PKR 45,000–75,000 per cycle**, although the final cost depends on whether medicines, monitoring and sperm preparation are included.
+ICSI is usually discussed for severe male factor infertility, sperm collected by a surgical procedure, or a past fertilisation problem. It is not needed in every IVF cycle. Read more on our [ICSI treatment page](https://www.kamranfertility.com/services/fertility-treatment/icsi) and in [ICSI treatment in Lahore](https://www.kamranfertility.com/resources/icsi-treatment-in-lahore).
 
-Before choosing IUI, ask:
+## Is IUI always the cheaper route?
 
-* Does the IUI price include ultrasound monitoring?
-* Are ovulation-induction medicines included?
-* Is sperm preparation included?
-* How many IUI cycles are reasonable before reviewing the plan?
-* What findings would suggest IVF may be more appropriate?
+**IUI costs less per cycle, but that does not always make it cheaper per baby.** Per-cycle price and the chance of a live birth are different questions.
 
-Read more: [IUI treatment in Lahore](https://www.kamranfertility.com/services/fertility-treatment/iui). Not sure whether IUI or IVF fits your situation? See [IVF vs IUI](https://www.kamranfertility.com/resources/ivf-vs-iui).
+A recent randomised trial called FIIX compared the two in couples with unexplained infertility. [Cumulative live birth was 31% with IUI and 55% with IVF](https://www.ajmc.com/view/ivf-beats-iui-for-early-live-births-in-unexplained-infertility). That result applies to that group only. It does not mean IVF is right for everyone, and professional guidance on how to sequence IUI and IVF is not identical.
 
-## IVF Cost in Lahore: What Should Be Included?
+In practice, IUI suits some couples well, such as those with mild male factor problems, ovulation problems or open tubes. IVF may suit others, including couples with tubal damage or older women. The best choice depends on your tests, not on the lower price. Our short guide to [IVF vs IUI](https://www.kamranfertility.com/resources/ivf-vs-iui) explains the difference, and the [IVF success rate guide for Pakistan](https://www.kamranfertility.com/resources/ivf-success-rate-in-pakistan) shows how results change with age.
 
-IVF involves stimulating the ovaries, retrieving eggs, fertilising them in a laboratory, and transferring an embryo into the uterus.
+## What do male fertility tests and sperm retrieval cost?
 
-Public market references commonly place IVF at approximately **PKR 830,000–970,000 per cycle**. Total patient costs can be higher when medicines, blood tests, embryo freezing, ICSI or additional procedures are charged separately.
+**A semen analysis is one of the cheapest fertility tests, at roughly PKR 2,100 to 3,000 in published lists.** Male factors contribute to infertility in a large share of couples, so it should happen early.
 
-### What may be included in an IVF package
+Our [semen analysis service](https://www.kamranfertility.com/services/assessment/semen-analysis) and [male fertility assessment](https://www.kamranfertility.com/services/assessment/male-fertility-test) cover what is checked. A single abnormal result is usually repeated, because sperm numbers vary. Our guide to [understanding a semen analysis](https://www.kamranfertility.com/resources/understanding-a-semen-analysis) explains the numbers.
 
-* Treatment planning
-* Ovarian stimulation monitoring
-* Egg retrieval
-* Laboratory fertilisation
-* Embryo culture
-* Fresh embryo transfer
+When no sperm are found in the semen, treatment depends on the cause. Some men need hormone treatment. Some need a procedure to collect sperm, followed by ICSI. A urological surgeon performs retrieval, and I coordinate it with your treatment cycle. I have not listed a price for retrieval, because I found no reliable published figure for Lahore. Ask for a separate written quote that includes surgeon, theatre, laboratory and sperm freezing fees.
 
-### What may be charged separately
+Read more in [azoospermia treatment in Lahore](https://www.kamranfertility.com/resources/azoospermia-treatment-in-lahore), [male infertility treatment: causes, tests and options](https://www.kamranfertility.com/resources/male-infertility-treatment), and [whether male infertility is permanent](https://www.kamranfertility.com/resources/is-male-infertility-permanent). Our [male infertility treatment page](https://www.kamranfertility.com/services/fertility-treatment/male-infertility) lists the services.
 
-* Stimulation injections
-* Additional blood tests
-* ICSI
-* Embryo freezing
-* Frozen embryo transfer
-* PGT
-* Anaesthesia
-* Follow-up pregnancy testing
-* Repeat cycles
+## Which fertility tests do you need, and what do they cost?
 
-Read more: [IVF treatment in Lahore](https://www.kamranfertility.com/services/fertility-treatment/ivf). Comparing providers? Use our checklist on [how to choose the right IVF centre in Lahore](https://www.kamranfertility.com/resources/ivf-center-in-lahore).
+**Most couples start with a consultation, a semen analysis, hormone tests and a pelvic ultrasound.** Not every couple needs every test.
 
-## ICSI Cost in Lahore: When Is It Needed?
+Published ranges for a consultation, semen analysis and AMH test add up to about PKR 7,650 to 13,760. Other tests depend on your history. These may include:
 
-ICSI is a specialised laboratory technique used as part of an IVF cycle. Instead of allowing sperm and eggs to fertilise together, a single sperm is injected directly into a mature egg.
+- Ovulation assessment and a [female fertility assessment](https://www.kamranfertility.com/services/assessment/female-fertility-assessment)
+- A [hormonal analysis](https://www.kamranfertility.com/services/assessment/hormonal-analysis) for both partners
+- Pelvic or scrotal ultrasound
+- Genetic tests when the sperm count is very low or absent
 
-ICSI may be considered in selected cases involving severe male-factor infertility, previous fertilisation difficulty or other specific clinical circumstances. It is not automatically necessary for every IVF patient.
+Bring every previous report. Recent, relevant results can save you from repeating a test. If you want to prepare for both partners, read our [fertility guide for couples in Lahore](https://www.kamranfertility.com/resources/fertility-guide-in-lahore).
 
-Public market references commonly list ICSI around **PKR 750,000–850,000**, but the final cost depends on whether it is bundled with IVF, the medication protocol, and whether embryo freezing or genetic testing is added.
+## Which hidden charges should you ask about?
 
-Read more: [ICSI treatment in Lahore](https://www.kamranfertility.com/resources/icsi-treatment-in-lahore) or the [ICSI service page](https://www.kamranfertility.com/services/fertility-treatment/icsi).
+**Ask about medicines, freezing, storage, anaesthesia, genetic testing, cancelled-cycle fees and outside laboratory charges.** A clear clinic can list each item before treatment begins.
 
-## Fertility Test Cost in Lahore
+[Checklist of hidden fertility treatment charges to ask about before paying](https://claude.ai/assets/hidden-fertility-treatment-charges-checklist.png "Hidden Fertility Charges to Ask About")
 
-Before recommending IVF or ICSI, a specialist may review existing reports or arrange targeted investigations.
+Two items surprise couples most. The first is yearly embryo storage, which continues for as long as embryos stay frozen. The second is what happens if a cycle is cancelled before egg retrieval. Policies differ, so get the answer in writing.
 
-Common fertility tests include:
+## What might your budget look like?
 
-* [Semen analysis](https://www.kamranfertility.com/services/assessment/semen-analysis)
-* Hormonal profile ([hormonal analysis](https://www.kamranfertility.com/services/assessment/hormonal-analysis))
-* [Ovulation assessment](https://www.kamranfertility.com/services/assessment/ovulation-test)
-* Ovarian reserve testing, including AMH where appropriate
-* Pelvic ultrasound
-* Review of previous fertility treatment records
+**You can sketch a budget by multiplying published ranges by the number of steps your plan needs.** These are illustrations. They are not quotes.
 
-For reference, Marham's price table lists semen analysis at roughly PKR 2,100–3,000 and an AMH test at roughly PKR 4,550–5,760. Prices vary by laboratory.
+[Budget illustrations in PKR: starting tests, three IUI cycles, and one IVF cycle with injections billed separately](https://claude.ai/assets/fertility-treatment-budget-examples-pkr.png "Budget Illustrations Using Published Ranges (PKR)")
 
-Not every patient needs every test. If you already have recent and valid reports, bring them to your consultation so the specialist can determine whether repeat testing is necessary. Start with a [female fertility assessment](https://www.kamranfertility.com/services/assessment/female-fertility-assessment) or [male fertility assessment](https://www.kamranfertility.com/services/assessment/male-fertility-test).
+- **Starting tests:** PKR 7,650 to 13,760 for a consultation, semen analysis and AMH test.
+- **Three IUI cycles:** PKR 135,000 to 225,000 for the cycles alone, at 45,000 to 75,000 each.
+- **One IVF cycle with injections billed separately:** PKR 880,000 to 1,120,000, from 830,000 to 970,000 plus 50,000 to 150,000 for injections.
 
-## Hidden Fertility Treatment Costs Patients Often Miss
+Frozen embryo transfers, storage, genetic testing and repeat cycles would add to these figures. If a plan needs surgery, add that quote too.
 
-Before paying for treatment, ask for a written, itemised estimate and confirm whether the following are included:
+## How do you compare fertility clinics in Lahore?
 
-* Consultation fee
-* Initial fertility tests
-* Ultrasound scans
-* Blood tests
-* Fertility medicines and injections
-* Sperm preparation
-* Egg retrieval
-* Laboratory fertilisation
-* ICSI
-* Embryo culture
-* Embryo transfer
-* Anaesthesia or sedation
-* Embryo freezing
-* Annual embryo storage
-* Frozen embryo transfer
-* Pregnancy test
-* Follow-up consultation
-* Cancellation or cycle-conversion charges
-* Referral charges for external laboratory or hospital services
+**Compare the total cost of one complete cycle, not the headline package price.** Then compare how clearly each clinic explains its plan.
 
-A transparent clinic should be able to explain these points before treatment begins.
-
-## How to Compare Fertility Clinic Quotations in Lahore
-
-Use this 10-step checklist before choosing a clinic:
+Use these ten steps:
 
 1. Ask each clinic for an itemised written estimate.
-2. Mark every item as "included," "extra," or "not applicable."
-3. Compare the total estimated cost of one complete cycle, not just the advertised package price.
-4. Ask whether fertility medicines are included.
-5. Ask how many ultrasound scans and blood tests are included.
-6. Ask whether ICSI is included or charged separately.
-7. Ask whether embryo freezing and annual storage are included.
-8. Ask what happens if the cycle is cancelled before egg retrieval.
-9. Ask whether previous reports can reduce repeat testing.
-10. Ask what clinical findings would change the recommended treatment plan.
+2. Mark every item as included, extra or not applicable.
+3. Compare the total for one complete cycle.
+4. Ask whether medicines are included.
+5. Ask how many scans and blood tests are included.
+6. Ask whether ICSI is included or extra.
+7. Ask whether embryo freezing and yearly storage are included.
+8. Ask what happens if the cycle is cancelled.
+9. Ask whether your previous reports can reduce repeat testing.
+10. Ask which findings would change the recommended plan.
 
-## When May IUI, IVF or ICSI Be Discussed?
+[Printable worksheet to compare two fertility clinic quotations line by line](https://claude.ai/assets/fertility-clinic-quotation-comparison-worksheet.png "Fertility Clinic Quotation Comparison Worksheet")
 
-| Clinical situation | Treatment pathway often discussed |
-|---|---|
-| Irregular ovulation or PCOS | Assessment, ovulation induction, IUI, IVF if needed |
-| Mild male-factor issue | Repeat semen analysis, hormonal review, IUI or IVF depending on findings |
-| Severe male-factor issue | Male fertility assessment, ICSI discussion, possible surgical sperm retrieval referral |
-| Tubal factor | Specialist assessment; IVF may be discussed |
-| Unexplained infertility | Timed management, IUI, or IVF depending on duration, age and preferences |
-| Previous failed IUI or IVF | Full records review, repeat testing where appropriate, revised plan or [second opinion](https://www.kamranfertility.com/services/support) |
+Also check the basics. Confirm that the doctor is registered with the Pakistan Medical and Dental Council. Ask whether the facility holds a Punjab Healthcare Commission licence. Be careful with promises of guaranteed pregnancy, pressure to start at once, or a refusal to put prices in writing.
 
-This table is educational only. Treatment should always be based on an individual assessment by a qualified fertility specialist.
+For more on choosing, see [how to choose the best fertility specialist in Lahore](https://www.kamranfertility.com/resources/best-fertility-specialist-in-lahore), [how to choose an IVF doctor](https://www.kamranfertility.com/resources/ivf-doctor-in-lahore) and [how to choose an IVF centre](https://www.kamranfertility.com/resources/ivf-center-in-lahore). If you already have a quote and want it checked, a [second opinion on fertility treatment](https://www.kamranfertility.com/resources/fertility-treatment-second-opinion) can show whether every step is needed. We also offer [support and second opinions](https://www.kamranfertility.com/services/support).
 
-## How Dr. Kamran Saleem Approaches Cost Transparency
+## When should you see a fertility specialist?
 
-At Kamran Fertility Clinic, the consultation approach emphasises reviewing previous reports before recommending new investigations, explaining diagnostic findings clearly, discussing alternatives and limitations, and developing individualised plans with patient consent. Learn more [about Dr. Kamran Saleem](https://www.kamranfertility.com/dr-kamran-saleem).
+**See a specialist after 12 months of trying without pregnancy if the woman is under 35, and after six months if she is 35 or older.** Go sooner if you already know of a problem.
 
-Rather than pressuring patients into a particular procedure, the focus is on understanding the underlying cause of the fertility difficulty and recommending investigations or treatment according to clinical need.
+Earlier help makes sense with irregular periods, a past pelvic infection, an abnormal semen report, endometriosis, or cancer treatment in the past. For a calm overview, read [when to consider seeing a fertility specialist](https://www.kamranfertility.com/resources/when-to-see-a-fertility-specialist). Starting early can also help you avoid expensive steps you do not need.
 
-## Book a Fertility Cost Consultation in Lahore
+Irregular cycles are a common reason couples seek help. Our guides to [PCOS and fertility](https://www.kamranfertility.com/resources/pcos-and-fertility) and [whether PCOS can cause infertility](https://www.kamranfertility.com/resources/can-pcos-cause-infertility) explain that route.
 
-The most accurate way to understand your fertility treatment cost is through an individual consultation. Dr. Kamran Saleem reviews your medical history and previous reports before recommending investigations or treatment, helping patients avoid unnecessary procedures where possible.
+## Can you plan treatment if you live outside Lahore or abroad?
 
-**Kamran Fertility Clinic, Lahore**
+**Yes, but plan the visits first.** An IVF cycle needs several appointments, and the number of visits changes the real cost of travel and time off work.
 
-* **Consultation:** Male and female fertility assessment, hormonal evaluation, semen analysis interpretation, and assisted reproductive treatment planning.
-* **WhatsApp / Phone:** [+92 314 8432789](https://wa.me/923148432789)
-* **Locations:** [DHA Lahore (Rasheed Hospital)](https://www.kamranfertility.com/locations/dha-lahore), [M.M. Alam Road (TAMC)](https://www.kamranfertility.com/locations/mm-alam-road-lahore) and [Shalamar (Shahnaz Hospital)](https://www.kamranfertility.com/locations/shalamar-lahore)
+The injections usually run for around ten to fourteen days, with scans and blood tests during that period. Then come egg retrieval and embryo transfer. Ask which steps must happen in person, and which scans or reports can be done near your home and reviewed here. Some overseas Pakistani couples travel for treatment, as [Dawn reported](https://www.dawn.com/news/1910153), so ask about timing before you book flights.
 
-Send your previous reports on WhatsApp to request a personalised consultation and a clear explanation of the investigations or treatment options relevant to your situation.
+You can send reports on WhatsApp before you travel. Our [IVF consultation guide](https://www.kamranfertility.com/resources/ivf-consultation-in-lahore) lists what to bring.
+
+## Where can you get a fertility consultation in Lahore?
+
+**Dr. Kamran Saleem sees patients at Kamran Fertility Clinic in three parts of Lahore.** He reviews your reports, explains the options in plain language, and gives you a written plan. Learn more [about Dr. Kamran Saleem](https://www.kamranfertility.com/dr-kamran-saleem).
+
+[Kamran Fertility Clinic locations in DHA Defence, Gulberg and Shalamar, Lahore, with listed clinic days](https://claude.ai/assets/kamran-fertility-clinic-lahore-locations.png "Kamran Fertility Clinic: Lahore Locations")
+
+| Location | Listed days and hours |
+| ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| [DHA Lahore, Rasheed Hospital](https://www.kamranfertility.com/locations/dha-lahore), Main Boulevard, DHA Defence | Weekdays, 3 pm to 6 pm |
+| [M.M. Alam Road, TAMC](https://www.kamranfertility.com/locations/mm-alam-road-lahore), Gulberg | Wednesday, 12 pm to 3 pm. Other days by appointment |
+| [Shalamar, Shahnaz Hospital](https://www.kamranfertility.com/locations/shalamar-lahore), Shalamar Link Road | Monday and Thursday, 6 pm to 9 pm |
+
+Please confirm the time on WhatsApp before you travel. If you live nearby, our local guides cover a [fertility consultation in DHA Lahore](https://www.kamranfertility.com/resources/ivf-consutation-near-dha-lahore) and a [fertility consultation in Shalamar](https://www.kamranfertility.com/resources/fertility-consultation-in-shalamar-lahore). For what happens at a first visit, see [fertility consultation in Lahore: what to expect](https://www.kamranfertility.com/resources/fertility-consultation).
+
+## Where should you read next? The fertility cost guide hub
+
+**This page is the starting point for all cost questions. Each topic below has its own detailed guide.**
+
+[Map of the fertility treatment cost guide hub linking IVF cost, IUI cost, test tube baby cost, success rates, male fertility tests and choosing a doctor](https://claude.ai/assets/fertility-cost-guide-hub-map.png "Fertility Cost Guide: Where to Read Next")
+
+**Costs by treatment**
+
+- [IVF treatment cost in Pakistan 2026](https://www.kamranfertility.com/resources/ivf-treatment-cost-in-pakistan)
+- [IUI treatment cost in Pakistan](https://www.kamranfertility.com/resources/iui-treatment-cost-in-pakistan)
+- [Test tube baby cost in Lahore](https://www.kamranfertility.com/resources/test-tube-baby-cost-in-lahore)
+
+**Chances and results**
+
+- [IVF success rates in Pakistan by age](https://www.kamranfertility.com/resources/ivf-success-rate-in-pakistan)
+- [IVF vs IUI](https://www.kamranfertility.com/resources/ivf-vs-iui)
+
+**Tests and assessment**
+
+- [Fertility tests for couples](https://www.kamranfertility.com/resources/fertility-test-for-couples)
+- [Male fertility test](https://www.kamranfertility.com/resources/male-fertility-test)
+- [Where to get a fertility assessment in Lahore](https://www.kamranfertility.com/resources/fertility-assessment-in-lahore)
+
+**Treatment guides**
+
+- [Infertility treatment in Lahore](https://www.kamranfertility.com/resources/infertility-treatment-in-lahore)
+- [Female infertility treatment](https://www.kamranfertility.com/resources/female-infertility-treatment)
+- [Egg and sperm freezing](https://www.kamranfertility.com/services/fertility-treatment/fertility-preservation) and [frozen embryo transfer](https://www.kamranfertility.com/services/fertility-treatment/fet)
+
+**Choosing a doctor**
+
+- [Andrologist in Lahore](https://www.kamranfertility.com/resources/andrologist-in-lahore)
+- [All fertility treatments](https://www.kamranfertility.com/services/fertility-treatment)
+
+## فرٹیلٹی علاج کا خرچ: مختصر اردو رہنمائی
+
+> لاہور میں فرٹیلٹی علاج کا خرچ علاج کی قسم پر منحصر ہے۔ شائع شدہ مارکیٹ رینج کے مطابق آئی یو آئی کا ایک سائیکل تقریباً 45,000 سے 75,000 روپے اور آئی وی ایف (ٹیسٹ ٹیوب بیبی) کا ایک سائیکل تقریباً 830,000 سے 970,000 روپے بتایا جاتا ہے۔ آئی سی ایس آئی الگ علاج نہیں بلکہ آئی وی ایف کا ایک لیبارٹری مرحلہ ہے۔ دوائیں، سکین، ایمبریو فریزنگ اور سٹوریج الگ چارج ہو سکتے ہیں۔ علاج شروع کرنے سے پہلے تحریری اور تفصیلی تخمینہ ضرور لیں۔ یہ قیمتیں ہمارے کلینک کی فیس نہیں ہیں۔
 
 ## Frequently Asked Questions
 
-### How much does fertility treatment cost in Lahore?
+### Is test tube baby cost the same as IVF cost?
 
-Fertility treatment costs vary by service. As indicative market references, IUI may cost around PKR 45,000–75,000 per cycle, ICSI around PKR 750,000–850,000, and IVF around PKR 830,000–970,000 per cycle, according to [Marham's price table](https://www.marham.pk/all-services/infertility-treatment/okara/area-okara). Medicines, monitoring, freezing and additional procedures can change the final amount.
+Yes. "Test tube baby" is the common name for IVF, so the cost is the same treatment. Eggs are fertilised in the laboratory and an embryo is transferred to the uterus. The price depends on medicines, ICSI, freezing and monitoring, so compare itemised quotes rather than the name used.
 
-### How much does IVF cost in Lahore?
+### Does a higher price mean a better chance of pregnancy?
 
-Public market estimates commonly place IVF at approximately PKR 830,000–970,000 per cycle. Always confirm whether stimulation medicines, blood tests, ultrasound monitoring, embryo freezing and transfer are included.
+No. A higher price does not guarantee a better result. Success depends mainly on the woman's age, the cause of infertility, egg and sperm quality, embryo development and laboratory standards. Ask each clinic how it explains results honestly, and be careful with any clinic that promises a pregnancy.
 
-### Is IUI cheaper than IVF?
+### Do both partners need tests before I get a price?
 
-Yes. IUI is generally less expensive and less complex than IVF because fertilisation occurs inside the body. However, IUI is not suitable for every fertility diagnosis, and IVF may be more appropriate in certain situations.
+Yes, in most cases. Infertility can involve the woman, the man or both. A semen analysis, hormone tests and a scan usually come first. The results decide whether you need IUI, IVF, ICSI or no procedure, so a reliable price depends on them. Bring any previous reports.
 
-### Is ICSI more expensive than IVF?
+### How many visits does an IVF cycle need?
 
-ICSI can be priced separately from IVF or included in an IVF package. It may be recommended when severe male-factor infertility or previous fertilisation problems are present, but it is not automatically necessary for every IVF cycle.
+Expect several visits. Injections usually run for around ten to fourteen days, with scans and blood tests during that time. Then come egg retrieval and embryo transfer. Ask the clinic which steps must happen in person, especially if you live outside Lahore or abroad.
 
-### Does the IVF price include medicines?
+### What happens to the cost if my IVF cycle is cancelled?
 
-Not always. Some clinics include medicines, while others charge them separately. Always request an itemised quotation that clearly separates consultation, investigations, injections, procedures, laboratory fees, freezing and follow-up.
+It depends on the clinic and on when the cancellation happens. Some clinics charge for medicines and monitoring already used, and some refund part of a package. Ask for the cancelled-cycle policy in writing before you pay, and ask what would cause a cancellation.
 
-### What is included in an IVF package?
+### How much does embryo freezing cost in Lahore?
 
-It depends on the clinic. A package may include ovarian stimulation monitoring, egg retrieval, laboratory fertilisation, embryo culture and embryo transfer. Medicines, ICSI, freezing, PGT and frozen embryo transfer may be additional.
+Prices differ by clinic, and I could not find a reliable published figure for Lahore. Ask for two numbers: the freezing fee and the yearly storage fee. Also ask what the later frozen embryo transfer costs, because freezing and transfer are usually billed separately from the first cycle.
 
-### Are fertility medicines expensive?
+### Can you review a quotation I got from another clinic?
 
-They can be a significant part of the total cost. The amount depends on the stimulation protocol, dosage, brand, duration of treatment and how the ovaries respond.
-
-### How much does a fertility consultation cost in Lahore?
-
-Public references indicate consultation fees in Pakistan may range from around PKR 1,000 to PKR 5,000, depending on the specialist and clinic. Confirm the consultation fee, duration, and whether follow-up visits are charged separately.
-
-### Do I need IVF if I have PCOS?
-
-No. Many women with PCOS can conceive naturally or with targeted support such as [ovulation induction](https://www.kamranfertility.com/services/fertility-treatment/ovulation-induction). IVF may be considered in selected cases, particularly when other treatments have not been successful or when additional fertility factors are present. Read more about [PCOS and fertility](https://www.kamranfertility.com/resources/pcos-and-fertility).
-
-### Does low AMH mean IVF is necessary?
-
-No. Low AMH may indicate reduced ovarian reserve, but it does not automatically mean IVF is required or that natural conception is impossible. AMH should be interpreted alongside age, ultrasound findings, menstrual history and previous treatment response.
-
-### Is semen analysis necessary before fertility treatment?
-
-Yes, [semen analysis](https://www.kamranfertility.com/services/assessment/semen-analysis) is commonly an early part of fertility assessment because male factors contribute significantly to infertility. NICE guidance recommends comparing semen analysis with WHO reference values and considering further assessment if results are abnormal.
-
-### Can infertility affect men as well as women?
-
-Yes. Infertility may involve male factors, female factors, both partners, or unexplained causes. A comprehensive assessment considers both partners where clinically appropriate.
-
-### When should we see a fertility specialist?
-
-Assessment is often recommended after 12 months of trying to conceive without success when the female partner is under 35, and after six months when she is 35 or older. Earlier consultation may be appropriate if there is a known reproductive health concern.
-
-### Can previous fertility reports reduce treatment costs?
-
-Yes. Previous semen analyses, hormonal tests, ultrasound reports and treatment records can help the specialist avoid unnecessary repeat investigations, provided the reports are recent and clinically relevant.
-
-### Does Kamran Fertility Clinic offer second opinions?
-
-Yes. Patients can arrange a consultation to review previous fertility treatment, unsuccessful cycles, external recommendations or complex reproductive histories. See [second opinions and previous treatment reviews](https://www.kamranfertility.com/services/support).
-
-### How can I book a fertility consultation in Lahore?
-
-You can contact Kamran Fertility Clinic through [WhatsApp](https://wa.me/923148432789) or telephone at +92 314 8432789 to discuss consultation availability, fees and appointment arrangements.
+Yes. Bring the quote and your reports, and Dr. Kamran Saleem will go through it with you at Kamran Fertility Clinic in Lahore. A second opinion can show whether each test and procedure is needed. It does not commit you to treatment with us.
 
 ## Conclusion
 
-Fertility treatment costs in Lahore should be compared at the level of the **complete treatment pathway**, not the advertised package price. IUI, IVF and ICSI involve different clinical purposes, laboratory requirements, medication needs and potential additional costs.
+The cost of fertility treatment in Lahore depends on your diagnosis, your age, your medicines and the extras around the cycle. Published ranges give you a starting point. A written, itemised plan gives you the real number. Compare the total for one complete cycle, ask about every extra, and start with tests, not procedures.
 
-The most useful comparison is not "which clinic has the lowest headline price," but "which clinic provides a clear, itemised, medically appropriate plan." Before starting treatment, request a written estimate, ask about hidden charges, share previous reports and discuss realistic options with a fertility specialist.
+If you want to talk through your reports or a quotation, [message the clinic on WhatsApp](https://wa.me/923148432789) at +92 314 8432789. There is no obligation to book anything. This guide gives general information and does not replace a personal consultation.
 
-If you are concerned about infertility, PCOS, low AMH, abnormal semen analysis, previous failed treatment or the cost of IVF, ICSI or IUI in Lahore, [book a consultation with Dr. Kamran Saleem](https://wa.me/923148432789) to discuss an individualised fertility plan.
+## About the author
+
+**Dr. Kamran Saleem** holds an MBBS (1988) and a Diploma in Genito-Urinary Medicine and Venereology from the University of Liverpool, UK (1998). He has 25 years' experience in reproductive health and fertility, and sees patients at Kamran Fertility Clinic in Lahore.
+
+## References and sources
+
+- [Marham: infertility treatment price table, Pakistan](https://www.marham.pk/all-services/infertility-treatment/okara/area-okara)
+- [Dawn: The hope and despair of fertility treatments, 2025](https://www.dawn.com/news/1910153)
+- [AJMC: IVF beats IUI for early live births in unexplained infertility, 2026](https://www.ajmc.com/view/ivf-beats-iui-for-early-live-births-in-unexplained-infertility)
