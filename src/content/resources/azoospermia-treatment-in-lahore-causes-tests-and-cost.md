@@ -173,7 +173,7 @@ Some causes can be corrected, but no one can promise a permanent cure. A repaire
 
 ### Is one zero sperm report enough to confirm azoospermia?
 
-No. The semen test should be repeated, with the sample centrifuged and searched carefully. Illness, incomplete collection and laboratory methods can affect a result. Tell the laboratory if any part of the sample was spilled.
+1. The semen test should be repeated, with the sample centrifuged and searched carefully. Illness, incomplete collection and laboratory methods can affect a result. Tell the laboratory if any part of the sample was spilled.
 
 ### Which doctor should I see for azoospermia?
 
@@ -181,7 +181,7 @@ See a doctor who assesses male infertility, such as a fertility specialist, andr
 
 ### Can azoospermia be caused by masturbation?
 
-No. Masturbation does not cause azoospermia or damage sperm production. Frequent ejaculation can lower the count in one sample for a short time, so follow the laboratory's advice on abstinence before testing.
+1. Masturbation does not cause azoospermia or damage sperm production. Frequent ejaculation can lower the count in one sample for a short time, so follow the laboratory's advice on abstinence before testing.
 
 ### Is micro-TESE better than TESA?
 
