@@ -8,11 +8,9 @@ category: Treatment
 readingTime: "\"5 min\""
 cover: /assets/azoospermia-treatment-in-lahore.png
 ---
-# Azoospermia Treatment in Lahore: Causes, Tests and Options
+&lt;!-- No H1 here: the site template prints the title. --&gt;
 
 *By Dr. Kamran Saleem, MBBS (1988), Diploma in Genito-Urinary Medicine and Venereology (University of Liverpool, UK, 1998). Updated December 2026.*
-
-[Three steps of azoospermia treatment in Lahore: confirm, find the cause, treat](https://claude.ai/assets/azoospermia-treatment-in-lahore.webp)
 
 Your report says "no sperm seen", and you may be wondering whether you can ever be a father. Many men can still have a biological child, though not all. Azoospermia treatment in Lahore starts with one question: are sperm blocked, or is the body making very few or none?
 
@@ -46,7 +44,7 @@ A new lump in the testicle needs a doctor's check within days, not months.
 
 **The cause is either a blocked route or a problem with sperm production.** Doctors call these obstructive and non-obstructive azoospermia.
 
-[Comparison of obstructive and non-obstructive azoospermia](https://claude.ai/assets/obstructive-vs-non-obstructive-azoospermia.webp)
+[Comparison of obstructive and non-obstructive azoospermia](https://www.kamranfertility.com/assets/obstructive-vs-non-obstructive-azoospermia.png "Two Types of Azoospermia: Obstructive and Non-Obstructive")
 
 | Question | Obstructive | Non-obstructive |
 | -------------- | ------------------------------------------------ | ----------------------------------------------------- |
@@ -65,7 +63,7 @@ FSH is the hormone that tells the testicles to make sperm. No single result prov
 
 **Diagnosis combines repeat semen tests, an examination and blood tests.** Genetic tests and scans help complete the picture.
 
-[Five steps used to diagnose azoospermia](https://claude.ai/assets/azoospermia-diagnosis-steps.webp)
+[Five steps used to diagnose azoospermia](https://www.kamranfertility.com/assets/azoospermia-diagnosis-steps.png "How Azoospermia Is Diagnosed: Five Steps")
 
 1. **Repeat semen analysis.** This confirms the finding and checks volume and acidity (pH).
 2. **History and examination.** We check testicle size and whether each vas deferens (sperm tube) can be felt.
