@@ -1,267 +1,296 @@
 ---
 title: "ICSI Specialist in Lahore: Treatment, Cost and Success Rate"
-description: "Looking for an ICSI specialist in Lahore? Understand ICSI treatment, costs, success factors and fertility testing. Explore your options with Dr. Kamran Saleem."
+description: >-
+  Looking for an ICSI specialist in Lahore? Understand ICSI treatment, costs,
+  success factors and fertility testing. Explore your options with Dr. Kamran
+  Saleem.
 publishDate: 2026-10-15
 category: IVF Treatment
 readingTime: 11 min read
 cover: /assets/icsi-spaclist-in-lahore.jpg
 ---
+&lt;!doctype html&gt;&lt;meta charset="utf-8"&gt;&lt;title&gt;Copy into CMS&lt;/title&gt;&lt;style&gt;img{max-width:700px}body{max-width:760px;margin:auto;font-family:sans-serif}&lt;/style&gt;&lt;body&gt;&lt;p&gt;&lt;em&gt;By Dr. Kamran Saleem, MBBS, Dip GUM &amp;amp; Ven (Liverpool, UK). Updated December 2026.&lt;/em&gt;&lt;/p&gt;
 
-## ICSI Specialist in Lahore: Treatment, Cost and Success Rate
+&lt;p&gt;&lt;img alt="ICSI specialist in Lahore guide by Kamran Fertility Clinic" src="[https://www.kamranfertility.com/assets/01-icsi-specialist-in-lahore.jpg](https://www.kamranfertility.com/assets/01-icsi-specialist-in-lahore.jpg)" /&gt;&lt;/p&gt;
 
-If you and your partner are struggling to conceive, a low sperm count or previous unsuccessful IVF cycle can raise difficult questions. You may be wondering whether ICSI could help and how to choose the right fertility specialist in Lahore.
+&lt;p&gt;If you are looking for an ICSI specialist in Lahore, you have probably already been through a lot: months of hoping, a worrying semen report, or family asking "koi khush khabri?" This guide explains in plain language when ICSI helps, when you may not need it, what it can cost and what to ask before you pay.&lt;/p&gt;
 
-**Intracytoplasmic sperm injection (ICSI)** is a specialised laboratory technique used during in vitro fertilisation (IVF). An embryologist injects one selected sperm directly into a mature egg to assist fertilisation. It can help in certain cases of male infertility, but it does not guarantee pregnancy.
+&lt;p&gt;&lt;strong&gt;Quick answer:&lt;/strong&gt; ICSI (intracytoplasmic sperm injection) is a form of IVF, often called "test tube baby" treatment. An embryologist injects one sperm directly into each mature egg. It is mainly used for male infertility or after poor fertilisation in an earlier IVF cycle. It does not guarantee a baby.&lt;/p&gt;
 
-At Kamran Fertility Clinic in Lahore, Dr. Kamran Saleem, MBBS, Dip GUM & Ven (UK), offers fertility consultations and treatment planning. Understanding when ICSI is appropriate, what it costs and which factors affect outcomes can help you make an informed decision.
+&lt;h2&gt;⁧اہم معلومات⁩&lt;/h2&gt;
 
-## Quick Answer: How Do You Choose an ICSI Specialist in Lahore?
+&lt;p&gt;⁧یہ علاج، جسے ICSI کہتے ہیں، ٹیسٹ ٹیوب بے بی (IVF) کا ایک طریقہ ہے۔ اس میں ایک سپرم براہِ راست انڈے میں ڈالا جاتا ہے۔ یہ زیادہ تر مردانہ بانجھ پن میں مدد دیتا ہے، مگر حمل کی ضمانت نہیں۔ علاج سے پہلے میاں اور بیوی دونوں کے ٹیسٹ کروائیں۔ ادویات سمیت تخمینی خرچ 6 لاکھ سے ساڑھے 8 لاکھ روپے ہے۔ منجمد ایمبریو منتقلی یا آپریشن سے سپرم حاصل کرنے کی ضرورت ہو تو خرچ بڑھ جاتا ہے۔ مشورے کے لیے واٹس ایپ کریں: ⁦+92 314 8432789⁩⁩&lt;/p&gt;
 
-Choose a fertility specialist who **assesses both partners, explains why ICSI may be appropriate and discusses costs, risks and realistic outcomes**. ICSI is commonly considered for significant male-factor infertility or previous fertilisation failure during IVF. The right treatment depends on your medical history, test results and the available laboratory services.
+&lt;h2&gt;What is ICSI treatment?&lt;/h2&gt;
 
-## What Is ICSI Treatment, and How Does It Work?
+&lt;p&gt;In standard IVF, eggs and many prepared sperm are placed together in a dish, and a sperm has to enter the egg by itself. In ICSI, the embryologist does that step with a very fine needle. Everything else, including hormone injections, egg collection and embryo transfer, is largely the same.&lt;/p&gt;
 
-ICSI is a fertilisation technique performed as part of IVF. Instead of placing sperm and eggs together in a laboratory dish, an embryologist injects one selected sperm directly into a mature egg.
+&lt;p&gt;&lt;img alt="Difference between IVF and ICSI fertilisation" src="[https://www.kamranfertility.com/assets/02-ivf-vs-icsi-difference.jpg](https://www.kamranfertility.com/assets/02-ivf-vs-icsi-difference.jpg)" /&gt;&lt;/p&gt;
 
-The procedure helps address certain problems with fertilisation. However, it cannot guarantee that an egg will fertilise, an embryo will develop normally or a pregnancy will result.
+&lt;h2&gt;Who needs ICSI?&lt;/h2&gt;
 
-### When might a fertility specialist recommend ICSI?
+&lt;p&gt;Your doctor may advise ICSI if you have:&lt;/p&gt;
 
-A specialist may consider ICSI when:
+&lt;ul&gt;
 
-* The male partner has a very low sperm count.
-* Sperm motility, meaning their ability to move, is significantly reduced.
-* Sperm morphology, meaning their shape, raises concerns alongside other findings.
-* Previous conventional IVF resulted in failed or very low fertilisation.
-* Sperm must be retrieved surgically because they are absent from the semen.
-* Another specific clinical reason supports using ICSI.
+&lt;li&gt;A very low sperm count, poor movement or a high share of abnormally shaped sperm.&lt;/li&gt;
 
-ICSI is not automatically better than conventional IVF. The decision should reflect the couple's diagnosis and treatment history, rather than the assumption that a more specialised procedure always produces better results.
+&lt;li&gt;Sperm that must be collected surgically (TESA or Micro-TESE).&lt;/li&gt;
 
-## Who Should Consult an ICSI Specialist in Lahore?
+&lt;li&gt;Very low or failed fertilisation in a previous IVF cycle.&lt;/li&gt;
 
-Couples experiencing difficulty conceiving may benefit from a fertility assessment before deciding whether they need ICSI. Both partners should be evaluated because male and female fertility factors can occur together.
+&lt;li&gt;Frozen eggs, or certain genetic tests on embryos (PGT-M).&lt;/li&gt;
 
-### Male infertility and sperm-related problems
+&lt;/ul&gt;
 
-Male infertility may result from reduced sperm production, poor sperm movement, hormonal conditions, blocked reproductive ducts or other medical problems. Some men have no sperm in their semen, although sperm may sometimes be retrieved directly from the testes.
+&lt;p&gt;&lt;img alt="When ICSI treatment is needed" src="[https://www.kamranfertility.com/assets/03-who-needs-icsi.jpg](https://www.kamranfertility.com/assets/03-who-needs-icsi.jpg)" /&gt;&lt;/p&gt;
 
-A **semen analysis** measures sperm concentration, movement, shape and other features. An abnormal result does not automatically mean natural conception is impossible or that ICSI is necessary.
+&lt;h3&gt;When you may not need ICSI&lt;/h3&gt;
 
-Read the clinic's guide to **[male fertility testing and understanding the results](https://www.kamranfertility.com/resources/male-infertility--treatment)**.
+&lt;p&gt;If the semen analysis is normal, ICSI is usually not the better choice. The &lt;a href="[https://www.asrm.org/practice-guidance/practice-committee-documents/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026/"&gt;2026](https://www.asrm.org/practice-guidance/practice-committee-documents/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026/">2026) American Society for Reproductive Medicine opinion&lt;/a&gt; does not recommend it routinely without male factor infertility. That includes unexplained infertility, few eggs, older age or PGT-A alone.&lt;/p&gt;
 
-### Female fertility factors
+&lt;p&gt;Ask your doctor one direct question: &lt;strong&gt;"What is the reason for ICSI in our case?"&lt;/strong&gt;&lt;/p&gt;
 
-The female partner's fertility also affects treatment planning. A specialist may assess ovulation, ovarian reserve, the uterus and the fallopian tubes.
+&lt;h2&gt;ICSI for male infertility: start with the right tests&lt;/h2&gt;
 
-Ovarian reserve refers to the remaining supply of eggs and the likely response to fertility medicines. Anti-Müllerian hormone (AMH) testing can help estimate ovarian reserve, but it cannot independently predict whether pregnancy will occur.
+&lt;p&gt;Infertility is not only a woman's issue. Both partners need assessment. A &lt;a href="[https://www.kamranfertility.com/services/tests/semen-analysis"&gt;semen](https://www.kamranfertility.com/services/tests/semen-analysis">semen) analysis&lt;/a&gt; is a simple first test, and an abnormal result is usually repeated before big decisions.&lt;/p&gt;
 
-Age, menstrual history, previous pregnancies and earlier fertility treatment can also influence the recommended approach.
+&lt;p&gt;The result alone does not decide treatment. Your doctor may also advise a &lt;a href="[https://www.kamranfertility.com/services/tests/male-fertility-hormone-test"&gt;male](https://www.kamranfertility.com/services/tests/male-fertility-hormone-test">male) fertility hormone test&lt;/a&gt; and a full &lt;a href="[https://www.kamranfertility.com/services/assessment/male-fertility-assessment"&gt;male](https://www.kamranfertility.com/services/assessment/male-fertility-assessment">male) fertility assessment&lt;/a&gt;. Some causes can be treated, so read about &lt;a href="[https://www.kamranfertility.com/services/fertility-treatment/male-infertility"&gt;male](https://www.kamranfertility.com/services/fertility-treatment/male-infertility">male) infertility treatment&lt;/a&gt; before moving straight to ICSI.&lt;/p&gt;
 
-### Previous IVF treatment that did not succeed
+&lt;p&gt;Women need a &lt;a href="[https://www.kamranfertility.com/services/assessment/female-fertility-assessment"&gt;female](https://www.kamranfertility.com/services/assessment/female-fertility-assessment">female) fertility assessment&lt;/a&gt; too, because egg reserve and age strongly affect the result.&lt;/p&gt;
 
-An unsuccessful IVF cycle does not automatically mean you need ICSI. Your specialist should review whether fertilisation occurred, how the embryos developed and what happened after transfer.
+&lt;h3&gt;What if there are no sperm in the semen (azoospermia)?&lt;/h3&gt;
 
-If conventional IVF resulted in failed fertilisation, ICSI may be considered in a later cycle. If fertilisation occurred but pregnancy did not follow, other factors may need assessment.
+&lt;p&gt;A zero count does not always mean there is no option. In some men, sperm can be collected from the testicle or epididymis and used for ICSI. Retrieval is not always successful, so discuss a backup plan and genetic testing first.&lt;/p&gt;
 
-## What Happens During ICSI Treatment?
+&lt;h3&gt;Does ICSI fix sperm DNA fragmentation?&lt;/h3&gt;
 
-ICSI follows most of the same stages as IVF, with an additional specialised fertilisation procedure in the laboratory.
+&lt;p&gt;No. ICSI does not repair damaged DNA, and choosing a sperm by its appearance does not prove its DNA is healthy. A high DNA fragmentation result on its own does not automatically mean you need ICSI.&lt;/p&gt;
 
-1. **Fertility assessment:** The doctor reviews both partners' medical histories and relevant test results to determine whether ICSI is suitable.
-2. **Ovarian stimulation:** Fertility medicines encourage the ovaries to develop multiple follicles, which are small structures containing eggs. Ultrasound scans and sometimes blood tests help monitor the response.
-3. **Egg collection and sperm preparation:** The fertility team collects eggs and prepares a sperm sample. Surgical sperm retrieval may be considered in selected cases.
-4. **Sperm injection:** An embryologist injects one selected sperm into each suitable mature egg using specialised laboratory equipment.
-5. **Fertilisation and embryo monitoring:** The laboratory checks which eggs have fertilised and monitors embryo development.
-6. **Embryo transfer:** If an embryo is suitable, the clinical team discusses whether and when transfer should take place.
+&lt;h2&gt;ICSI treatment process, step by step&lt;/h2&gt;
 
-Not every collected egg will be mature, fertilise or develop into a suitable embryo. The outcome depends on several factors, and your specialist should explain what each stage means for your treatment.
+&lt;p&gt;&lt;img alt="ICSI treatment process step by step" src="[https://www.kamranfertility.com/assets/04-icsi-treatment-process.jpg](https://www.kamranfertility.com/assets/04-icsi-treatment-process.jpg)" /&gt;&lt;/p&gt;
 
-For an overview of available treatment options, visit **[Fertility Treatment in Lahore](https://www.kamranfertility.com/services/fertility-treatment)**.
+&lt;ol&gt;
 
-## What Is the Difference Between IVF and ICSI?
+&lt;li&gt;&lt;strong&gt;Assessment:&lt;/strong&gt; history, tests, previous reports and a written plan.&lt;/li&gt;
 
-IVF and ICSI both involve collecting eggs, laboratory fertilisation and possible embryo transfer. The main difference is how fertilisation takes place.
+&lt;li&gt;&lt;strong&gt;Ovarian stimulation:&lt;/strong&gt; hormone injections, usually for about 10 to 12 days, with scans and blood tests.&lt;/li&gt;
 
-| Feature | Conventional IVF | IVF with ICSI |
-| --- | --- | --- |
-| Fertilisation method | Sperm and eggs are placed together in the laboratory | One sperm is injected directly into a mature egg |
-| Common indication | Fertility problems where conventional IVF is appropriate | Significant male-factor infertility or previous fertilisation failure |
-| Laboratory procedure | Sperm fertilises the egg without direct injection | An embryologist performs a specialised injection |
-| Pregnancy guaranteed? | No | No |
-| Appropriate for everyone? | No | No |
+&lt;li&gt;&lt;strong&gt;Trigger and egg collection:&lt;/strong&gt; eggs are collected about 34 to 36 hours after the trigger injection, using sedation or anaesthesia.&lt;/li&gt;
 
-ICSI can improve fertilisation chances in selected cases, particularly when sperm-related problems are significant. It does not consistently improve pregnancy or live-birth outcomes when there is no suitable reason to use it.
+&lt;li&gt;&lt;strong&gt;Sperm preparation:&lt;/strong&gt; a fresh, frozen or surgically collected sample is prepared.&lt;/li&gt;
 
-The American Society for Reproductive Medicine advises against routine ICSI for certain patients without male-factor infertility or previous fertilisation failure. **Ask your specialist why ICSI is being recommended for your particular circumstances.**
+&lt;li&gt;&lt;strong&gt;Injection:&lt;/strong&gt; one sperm is injected into each mature egg.&lt;/li&gt;
 
-## What Is the Success Rate of ICSI?
+&lt;li&gt;&lt;strong&gt;Embryo culture:&lt;/strong&gt; fertilisation is checked the next day. Embryos grow for three to six days.&lt;/li&gt;
 
-ICSI success depends on the couple's medical circumstances, including the female partner's age, egg quality, sperm health and embryo development. The procedure assists fertilisation, but fertilisation alone does not guarantee a pregnancy or live birth.
+&lt;li&gt;&lt;strong&gt;Embryo transfer:&lt;/strong&gt; fresh or &lt;a href="[https://www.kamranfertility.com/services/fertility-treatment/fet"&gt;frozen](https://www.kamranfertility.com/services/fertility-treatment/fet">frozen) embryo transfer&lt;/a&gt;. The number of embryos is decided individually; one is often safest.&lt;/li&gt;
 
-There is no single success rate that accurately represents every ICSI patient in Lahore. Clinics may report different outcomes, so ask what their published figures actually measure.
+&lt;li&gt;&lt;strong&gt;Pregnancy test:&lt;/strong&gt; usually around two weeks after egg collection.&lt;/li&gt;
 
-### Which factors affect ICSI success?
+&lt;/ol&gt;
 
-* **Age:** Female age is an important factor in egg quality and reproductive outcomes.
-* **Egg maturity:** Only suitable mature eggs can undergo ICSI.
-* **Sperm health:** Significant sperm abnormalities may affect fertilisation and embryo development.
-* **Embryo development:** Not every fertilised egg develops into an embryo suitable for transfer.
-* **Uterine health:** Conditions affecting the uterus may influence implantation.
-* **Underlying diagnosis:** The reason for infertility helps determine whether ICSI is likely to be useful.
+&lt;p&gt;Not every egg is mature, and not every injected egg fertilises. One &lt;a href="[https://www.gatesheadhealth.nhs.uk/resources/intracytoplasmic-sperm-injection-icsi/"&gt;NHS](https://www.gatesheadhealth.nhs.uk/resources/intracytoplasmic-sperm-injection-icsi/">NHS) patient guide&lt;/a&gt; puts average fertilisation at about 65% of injected eggs.&lt;/p&gt;
 
-Ask whether the clinic reports fertilisation rates, clinical pregnancy rates or live-birth rates. These are different outcomes and should not be compared as if they mean the same thing.
+&lt;h2&gt;ICSI success rates by age&lt;/h2&gt;
 
-### Does ICSI guarantee a baby?
+&lt;p&gt;Fertilisation is not the same as pregnancy, and pregnancy is not the same as a live birth. Always ask for the &lt;strong&gt;live birth rate&lt;/strong&gt;.&lt;/p&gt;
 
-No. Some eggs may not fertilise, some embryos may stop developing, and some transfers do not result in pregnancy. A specialist can explain the factors affecting your chances, but no doctor can guarantee an individual outcome.
+&lt;p&gt;&lt;img alt="IVF and ICSI live birth rates by woman's age, UK data" src="[https://www.kamranfertility.com/assets/05-ivf-icsi-success-rate-by-age.jpg](https://www.kamranfertility.com/assets/05-ivf-icsi-success-rate-by-age.jpg)" /&gt;&lt;/p&gt;
 
-## How Much Does ICSI Treatment Cost in Lahore, Pakistan?
+&lt;p&gt;&lt;a href="[https://www.hfea.gov.uk/about-us/media-centre/key-facts-and-statistics"&gt;UK](https://www.hfea.gov.uk/about-us/media-centre/key-facts-and-statistics">UK) regulator (HFEA) data for 2022&lt;/a&gt; gives preliminary birth rates per fresh embryo transferred, using the patient's own eggs:&lt;/p&gt;
 
-The total cost of ICSI in Lahore depends on the clinic, laboratory charges, medicines, investigations and the treatment plan. There is no single verified price that applies to every couple.
+&lt;table&gt;
 
-ICSI is generally performed as part of an IVF cycle, so ask for the **complete estimated cost** rather than the injection procedure alone. You can also read our guide to **[IVF treatment cost in Pakistan](https://www.kamranfertility.com/resources/ivf-treatment-cost-in-pakistan)** to understand what can change the overall price.
+&lt;thead&gt;
 
-### What should an ICSI treatment quote include?
+&lt;tr&gt;
 
-Ask the clinic whether its estimate covers:
+&lt;th&gt;Woman's age&lt;/th&gt;
 
-* Initial fertility consultation and investigations
-* Ovarian stimulation medicines and injections
-* Ultrasound monitoring and blood tests
-* Egg collection and associated charges
-* ICSI laboratory fees
-* Embryo culture and transfer
-* Anaesthesia, where required
-* Embryo freezing and storage, if applicable
-* Additional investigations or procedures
+&lt;th&gt;Birth rate per embryo transferred&lt;/th&gt;
 
-Some clinics combine IVF and ICSI charges into one package. Others charge for laboratory procedures, medicines and additional services separately.
+&lt;/tr&gt;
 
-For current pricing, contact Kamran Fertility Clinic and request a written estimate based on your treatment plan. Confirm what is included before committing to a cycle.
+&lt;/thead&gt;
 
-### How much does an ICSI injection cost?
+&lt;tbody&gt;
 
-ICSI is not an injection administered into a patient's body. It is a laboratory procedure in which an embryologist injects a sperm directly into an egg.
+&lt;tr&gt;
 
-If you mean the ICSI procedure fee, ask for the laboratory charge or combined IVF-ICSI package price. Fertility medicine injections used during ovarian stimulation are separate expenses and depend on the prescribed treatment plan.
+&lt;td&gt;18–34&lt;/td&gt;
 
-## How Do You Choose the Best IVF Doctor in Lahore?
+&lt;td&gt;35%&lt;/td&gt;
 
-The best IVF doctor for you is one who understands your diagnosis, explains your options and provides realistic information about outcomes and costs. An advertised success rate or low package price alone cannot establish which specialist is best for every couple.
+&lt;/tr&gt;
 
-Before choosing a doctor or fertility centre, consider these questions:
+&lt;tr&gt;
 
-### 1. Does the doctor assess both partners?
+&lt;td&gt;40–42&lt;/td&gt;
 
-A complete evaluation considers male and female fertility factors.
+&lt;td&gt;10%&lt;/td&gt;
 
-### 2. Is the treatment recommendation explained?
+&lt;/tr&gt;
 
-Ask why ICSI is preferable to conventional IVF in your case.
+&lt;tr&gt;
 
-### 3. Are laboratory arrangements clear?
+&lt;td&gt;43–44&lt;/td&gt;
 
-Confirm where the procedure takes place and who performs it.
+&lt;td&gt;5%&lt;/td&gt;
 
-### 4. Are success figures explained properly?
+&lt;/tr&gt;
 
-Ask whether they relate to fertilisation, pregnancy or live birth.
+&lt;/tbody&gt;
 
-### 5. Are costs transparent?
+&lt;/table&gt;
 
-Request a breakdown of medicines, laboratory procedures and possible additional charges.
+&lt;p&gt;These are UK figures for IVF treatment overall. They are not results from Lahore, from our clinic or for ICSI alone. Your chance also depends on egg reserve, sperm, embryo quality, the womb and the laboratory.&lt;/p&gt;
 
-### 6. Are alternatives discussed?
+&lt;h2&gt;ICSI cost in Lahore (2026)&lt;/h2&gt;
 
-A responsible specialist should explain when another treatment may be more suitable.
+&lt;p&gt;&lt;img alt="ICSI cost in Lahore breakdown in Pakistani rupees" src="[https://www.kamranfertility.com/assets/06-icsi-cost-in-lahore.jpg](https://www.kamranfertility.com/assets/06-icsi-cost-in-lahore.jpg)" /&gt;&lt;/p&gt;
 
-For a broader checklist, see **[How to Choose the Right IVF Center in Lahore](https://www.kamranfertility.com/resources/ivf-center-in-lahore)**.
+&lt;table&gt;
 
-### Is Kamran Fertility Clinic an option for fertility care in Lahore?
+&lt;thead&gt;
 
-Kamran Fertility Clinic provides fertility consultations and treatment planning with Dr. Kamran Saleem, MBBS, Dip GUM & Ven (UK). His listed areas of experience include male and female fertility concerns and planning for assisted fertility treatments, including IVF and ICSI.
+&lt;tr&gt;
 
-The clinic states that it collaborates with laboratories, imaging services and fertility centres, with referrals when treatment is better managed elsewhere. Patients should confirm current ICSI availability, the performing laboratory, the treatment team and the complete cost directly with the clinic.
+&lt;th&gt;Item&lt;/th&gt;
 
-You can learn more about **[fertility assessment and diagnosis in Lahore](https://www.kamranfertility.com/services/assessment)** before deciding on a treatment.
+&lt;th&gt;Estimated cost (PKR)&lt;/th&gt;
 
-## What Are the Risks and Limitations of ICSI?
+&lt;/tr&gt;
 
-ICSI shares many risks with IVF, including reactions to fertility medicines, complications associated with egg collection and the possibility that treatment will not result in pregnancy. The injection can also damage an egg, making it unsuitable for further development.
+&lt;/thead&gt;
 
-Other considerations include:
+&lt;tbody&gt;
 
-* **Ovarian hyperstimulation syndrome (OHSS):** A reaction to fertility medicines that causes enlarged ovaries and, in more serious cases, fluid accumulation and other complications.
-* **Multiple pregnancy:** Transferring more than one embryo increases the chance of twins or higher-order pregnancies and related complications.
-* **Genetic factors:** Some causes of severe male infertility can be inherited. A specialist may recommend genetic testing or counselling in selected cases.
-* **Emotional and financial strain:** Repeated investigations and unsuccessful treatment cycles can be difficult for both partners.
+&lt;tr&gt;
 
-Research has examined certain health outcomes following ICSI, but some risks may relate to the underlying infertility rather than the procedure itself. Discuss risks relevant to your medical history with your specialist.
+&lt;td&gt;ICSI clinical and lab package&lt;/td&gt;
 
-## Common Myths About ICSI
+&lt;td&gt;450,000–600,000&lt;/td&gt;
 
-**Myth 1: ICSI always works better than IVF.**
-Fact: ICSI can help with specific fertilisation problems, particularly male-factor infertility. It is not automatically more effective when conventional IVF is appropriate.
+&lt;/tr&gt;
 
-**Myth 2: A very low sperm count means pregnancy is impossible.**
-Fact: Some couples with severe male-factor infertility may conceive using ICSI. The options depend on the cause and the results of further assessment.
+&lt;tr&gt;
 
-**Myth 3: Fertilisation means pregnancy is guaranteed.**
-Fact: Fertilisation is only one stage. An embryo must continue developing, implant and progress for a pregnancy to result.
+&lt;td&gt;Stimulation medicines&lt;/td&gt;
 
-**Myth 4: Only the woman needs fertility testing.**
-Fact: Both partners should be assessed. A semen analysis can provide important information about male fertility and help guide treatment decisions.
+&lt;td&gt;150,000–250,000&lt;/td&gt;
 
-**Myth 5: Every couple with unexplained infertility needs ICSI.**
-Fact: ICSI is not routinely necessary for every case of unexplained infertility. The specialist should identify a clear clinical reason before recommending it.
+&lt;/tr&gt;
 
-## Frequently Asked Questions About ICSI in Lahore
+&lt;tr&gt;
 
-### How much does ICSI treatment cost in Lahore, Pakistan?
+&lt;td&gt;Frozen transfer and freezing, if needed&lt;/td&gt;
 
-The price varies by clinic, medicines, laboratory procedures and package inclusions. Request a current itemised estimate covering the complete treatment cycle, including any additional services.
+&lt;td&gt;100,000–150,000&lt;/td&gt;
 
-### What is the success rate of ICSI?
+&lt;/tr&gt;
 
-ICSI can help sperm fertilise an egg, but fertilisation is not the same as pregnancy or live birth. Outcomes depend on factors such as age, egg and sperm health, embryo development and the cause of infertility.
+&lt;tr&gt;
 
-### Who is the best doctor for IVF in Lahore?
+&lt;td&gt;Surgical sperm retrieval, if needed&lt;/td&gt;
 
-The right doctor depends on your diagnosis, treatment history and clinical needs. Look for a fertility specialist who assesses both partners, explains treatment choices and discusses outcomes and costs clearly.
+&lt;td&gt;100,000–180,000&lt;/td&gt;
 
-### How much does an ICSI injection cost?
+&lt;/tr&gt;
 
-ICSI is a laboratory procedure rather than an injection administered to the patient. Ask the clinic for the ICSI laboratory fee separately, and confirm the cost of fertility medicine injections if these are prescribed.
+&lt;/tbody&gt;
 
-### Is ICSI better than conventional IVF?
+&lt;/table&gt;
 
-ICSI is often appropriate for significant sperm-related fertility problems or previous fertilisation failure. When there is no suitable indication for ICSI, conventional IVF may be equally appropriate.
+&lt;p&gt;A cycle with medicines comes to about &lt;strong&gt;PKR 600,000–850,000&lt;/strong&gt;. With freezing and frozen transfer it can reach &lt;strong&gt;PKR 1,000,000&lt;/strong&gt;, and with surgical sperm retrieval &lt;strong&gt;PKR 1,180,000&lt;/strong&gt;. Consultation, tests and genetic testing may be extra.&lt;/p&gt;
 
-### Is ICSI suitable for severe male infertility?
+&lt;p&gt;Before you pay, ask for a written quote. Check what happens to the fee if no eggs or sperm are found, or the cycle is cancelled.&lt;/p&gt;
 
-ICSI can help some couples when sperm count or movement is severely reduced. If sperm are absent from the semen, further assessment may determine whether surgical sperm retrieval is possible and appropriate.
+&lt;h2&gt;Risks and limitations of ICSI&lt;/h2&gt;
 
-### How long does ICSI treatment take?
+&lt;ul&gt;
 
-An IVF-ICSI cycle commonly takes several weeks from the start of ovarian stimulation through egg collection and embryo transfer. The schedule varies depending on treatment response and whether embryos are transferred fresh or frozen for later use.
+&lt;li&gt;&lt;strong&gt;Ovarian hyperstimulation (OHSS):&lt;/strong&gt; get urgent care for severe tummy pain, swelling, vomiting or breathlessness.&lt;/li&gt;
 
-### Can ICSI work after a failed IVF cycle?
+&lt;li&gt;&lt;strong&gt;Egg collection:&lt;/strong&gt; bleeding or infection can occur, and soreness afterwards is common.&lt;/li&gt;
 
-It may help if the earlier cycle resulted in failed or very low fertilisation during conventional IVF. If fertilisation occurred but pregnancy did not follow, the specialist should review the previous cycle before recommending another approach. Kamran Fertility also provides **[second opinions and previous treatment reviews](https://www.kamranfertility.com/services/support)** for couples who want an independent perspective.
+&lt;li&gt;&lt;strong&gt;Pregnancy risks:&lt;/strong&gt; twins or more raise risks for mother and babies. Ectopic pregnancy is also possible.&lt;/li&gt;
 
-## Speak With a Fertility Specialist in Lahore
+&lt;li&gt;&lt;strong&gt;Child health:&lt;/strong&gt; most babies are healthy. Research shows a &lt;a href="[https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/Assisted-reproductive-technology-IVF-and-ICSI?viewAsPdf=true"&gt;small](https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/Assisted-reproductive-technology-IVF-and-ICSI?viewAsPdf=true">small) increase in birth defect risk&lt;/a&gt; with IVF and ICSI compared with natural conception. Some male genetic problems can also pass to a child.&lt;/li&gt;
 
-If you and your partner have been trying to conceive without success, begin by reviewing your fertility history and relevant test results. Understanding the cause of infertility can help you decide whether ICSI, conventional IVF or another option deserves consideration.
+&lt;li&gt;&lt;strong&gt;Emotional strain:&lt;/strong&gt; a failed cycle hurts. Plan for support and for your budget before starting.&lt;/li&gt;
 
-You can contact Kamran Fertility Clinic to enquire about a consultation with Dr. Kamran Saleem. Ask about current ICSI availability, laboratory arrangements, treatment costs and the next appropriate steps.
+&lt;/ul&gt;
 
-The clinic offers consultations at locations including:
+&lt;h2&gt;Is ICSI allowed in Islam and in Pakistani law?&lt;/h2&gt;
 
-* Rasheed Hospital — Main Boulevard, DHA Defence, Lahore
-* TAMC — M.M. Alam Road, Lahore
-* Shahnaz Hospital — Shalamar Link Road, Lahore
+&lt;p&gt;Many couples ask this quietly. In 2017, the &lt;a href="[https://tribune.com.pk/story/1334709/entertainment"&gt;Federal](https://tribune.com.pk/story/1334709/entertainment">Federal) Shariat Court ruled&lt;/a&gt; that test tube baby treatment is lawful when the sperm is the husband's, the egg is the wife's and the wife carries the pregnancy. It ruled surrogacy and other arrangements unlawful. For personal religious guidance, speak to a scholar you trust.&lt;/p&gt;
 
-Confirm the appropriate location and appointment arrangements directly.
+&lt;h2&gt;How to choose the best ICSI specialist in Lahore&lt;/h2&gt;
 
-You can also message the clinic on WhatsApp to ask questions before deciding whether to book. **There is no obligation to proceed with treatment.**
+&lt;p&gt;Do not choose by advertisement or a promised success rate. Ask:&lt;/p&gt;
+
+&lt;ul&gt;
+
+&lt;li&gt;Why do we need ICSI, and what are the alternatives, such as &lt;a href="[https://www.kamranfertility.com/services/fertility-treatment/iui"&gt;IUI&lt;/a&gt;](https://www.kamranfertility.com/services/fertility-treatment/iui">IUI</a>) or &lt;a href="[https://www.kamranfertility.com/services/fertility-treatment/ivf"&gt;standard](https://www.kamranfertility.com/services/fertility-treatment/ivf">standard) IVF&lt;/a&gt;?&lt;/li&gt;
+
+&lt;li&gt;Who collects the eggs, who performs the injection and at which laboratory?&lt;/li&gt;
+
+&lt;li&gt;What are your live birth rates for couples of our age?&lt;/li&gt;
+
+&lt;li&gt;What is included in the price?&lt;/li&gt;
+
+&lt;li&gt;How many embryos do you advise transferring, and why?&lt;/li&gt;
+
+&lt;/ul&gt;
+
+&lt;h2&gt;Consult Dr. Kamran Saleem in Lahore&lt;/h2&gt;
+
+&lt;p&gt;Dr. Kamran Saleem holds an MBBS (1988) and a Diploma in Genito-Urinary Medicine and Venereology from the University of Liverpool (1998), with 25 years in reproductive health and fertility. He assesses both male and female concerns and helps couples plan treatment. The clinic works with laboratories and fertility centres and tells you what is done in-house and what needs referral. Read more &lt;a href="[https://www.kamranfertility.com/dr-kamran-saleem"&gt;about](https://www.kamranfertility.com/dr-kamran-saleem">about) Dr. Kamran&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Consultations are available at:&lt;/p&gt;
+
+&lt;ul&gt;
+
+&lt;li&gt;&lt;a href="[https://www.kamranfertility.com/locations/dha-lahore"&gt;DHA](https://www.kamranfertility.com/locations/dha-lahore">DHA): Rasheed Hospital&lt;/a&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;a href="[https://www.kamranfertility.com/locations/mm-alam-road-lahore"&gt;Gulberg](https://www.kamranfertility.com/locations/mm-alam-road-lahore">Gulberg): TAMC, M.M. Alam Road&lt;/a&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;a href="[https://www.kamranfertility.com/locations/shalamar-lahore"&gt;Shalamar](https://www.kamranfertility.com/locations/shalamar-lahore">Shalamar): Shahnaz Hospital&lt;/a&gt;&lt;/li&gt;
+
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;WhatsApp or call &lt;a href="[https://wa.me/923148432789"&gt;+92](https://wa.me/923148432789">+92) 314 8432789&lt;/a&gt;.&lt;/strong&gt; Bring both partners' reports and details of any earlier cycles. See our &lt;a href="[https://www.kamranfertility.com/services/fertility-treatment/icsi"&gt;ICSI](https://www.kamranfertility.com/services/fertility-treatment/icsi">ICSI) treatment service&lt;/a&gt; for the next step.&lt;/p&gt;
+
+&lt;h2&gt;Conclusion&lt;/h2&gt;
+
+&lt;p&gt;The right ICSI specialist in Lahore will explain why you need it, what your realistic chances are and what the full bill may be. Start with proper tests for both partners, then decide without pressure.&lt;/p&gt;
+
+&lt;h2&gt;Frequently Asked Questions&lt;/h2&gt;
+
+&lt;h3&gt;Does ICSI guarantee pregnancy?&lt;/h3&gt;
+
+&lt;p&gt;No. ICSI helps sperm and egg come together, but it cannot guarantee that an embryo will develop, implant or lead to a birth. Age and egg quality matter greatly. Ask your doctor for a realistic estimate for your own situation before starting.&lt;/p&gt;
+
+&lt;h3&gt;Is egg collection for ICSI painful?&lt;/h3&gt;
+
+&lt;p&gt;You are given sedation or anaesthesia, so you should not feel significant pain during the procedure. Cramping or soreness afterwards is common. Contact your doctor urgently if you have severe pain, fever, heavy bleeding, swelling or difficulty breathing.&lt;/p&gt;
+
+&lt;h3&gt;How long does one ICSI cycle take?&lt;/h3&gt;
+
+&lt;p&gt;The active part usually takes about two to three weeks, from starting injections to embryo transfer. Tests and planning come before it. A frozen embryo transfer happens later, so it adds several weeks or more to the timeline.&lt;/p&gt;
+
+&lt;h3&gt;Can ICSI work with a very low sperm count?&lt;/h3&gt;
+
+&lt;p&gt;Yes, it can, because only one live sperm is needed for each mature egg. This does not mean every egg will fertilise or that pregnancy will follow. The cause of the low count should still be assessed, as some causes can be treated.&lt;/p&gt;
+
+&lt;h3&gt;Can ICSI be used to choose a boy or girl?&lt;/h3&gt;
+
+&lt;p&gt;ICSI itself does not choose a baby's sex. It only places a sperm inside an egg. It is a fertility treatment, and you should not expect it to influence whether you have a son or a daughter.&lt;/p&gt;
+
+&lt;h3&gt;Are ICSI babies normal and healthy?&lt;/h3&gt;
+
+&lt;p&gt;Most children born after ICSI are healthy. Studies show a small increase in some risks compared with natural conception, partly linked to the parents' own fertility problems. Ask about genetic testing if the sperm count is severely low or zero.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;This article is general information and does not replace a consultation with a qualified doctor.&lt;/em&gt;&lt;/p&gt;&lt;/body&gt;
