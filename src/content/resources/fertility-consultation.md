@@ -104,6 +104,4 @@ Not automatically. Advice depends on your age, history, results and how long you
 
 You can ask who will see your records and how to speak to the doctor privately.
 
-*This article is general information and does not replace a consultation with a qualified doctor.*
-
 [**Book a fertility assessment in Lahore on WhatsApp: +92 314 8432789**](https://wa.me/923148432789)
