@@ -1,370 +1,311 @@
 ---
-title: "IVF Doctor in Lahore: How to Choose the Right Specialist"
-description: "Looking for an IVF doctor in Lahore? Learn how to choose the right fertility specialist, understand IVF costs, success factors, and treatment options."
+title: "How to Choose an IVF Doctor in Lahore: 12 Key Questions"
+description: >-
+  Choosing an IVF doctor in Lahore? Check qualifications, tests for both
+  partners, success rates and costs, plus 12 questions to ask before you decide.
 publishDate: 2026-10-06
 category: IVF Treatment
 readingTime: 10 min read
-cover: /assets/ivf-doctor-in-lahore.jpg
+cover: /assets/ivf-01-doctor-guide.jpg
 ---
+# How to Choose an IVF Doctor in Lahore: A Practical Guide for Couples
 
-## IVF Doctor in Lahore: How to Choose the Right Fertility Specialist
+**How to Choose an IVF Doctor in Lahore**
 
-Choosing an IVF doctor in Lahore is not simply about finding a clinic with a high success-rate claim. IVF is a medical treatment, and the right specialist should first understand **why pregnancy has not occurred, whether IVF is actually appropriate, and what treatment gives both partners a reasonable chance of success**.
+Choose an IVF doctor in Lahore by checking five things: verifiable qualifications, testing of **both** husband and wife, a clear reason why IVF suits you, a named team and laboratory for each procedure, and a written estimate of the total cost. Be careful with anyone who promises a pregnancy.
 
-For couples in Lahore, this means looking beyond advertisements and asking about medical qualifications, fertility assessment, male-factor infertility, laboratory standards, treatment planning, risks, and the total cost of care.
+If you have been trying for a baby, you may be carrying more than medical worry: questions from family, advice from everyone, and money on your mind. You deserve clear answers. This guide will help you ask for them.
 
-At Kamran Fertility Clinic in Lahore, Dr. Kamran Saleem is an MBBS doctor with a Diploma in Genitourinary Medicine and Venereology from the UK, with a clinical focus that includes male infertility.
+## اہم معلومات
 
-This distinction matters because infertility can involve the woman, the man, both partners, or remain unexplained. The first consultation should therefore look at the couple rather than automatically treating IVF as the first step.
+اگر کوشش کے باوجود حمل نہیں ٹھہر رہا تو صرف بیوی کو ذمہ دار نہ سمجھیں۔ میاں اور بیوی دونوں کا معائنہ اور ٹیسٹ ضروری ہیں۔ ہر جوڑے کو آئی وی ایف (IVF) کی ضرورت نہیں ہوتی، اور کوئی ڈاکٹر کامیابی کی ضمانت نہیں دے سکتا۔
 
-## Who Is the Best IVF Doctor in Lahore?
+علاج شروع کرنے سے پہلے پوچھیں کہ آئی وی ایف کیوں ضروری ہے، کل خرچ کتنا ہوگا، اور انڈے نکالنے اور ایمبریو منتقل کرنے کا عمل کون اور کہاں کرے گا۔
 
-There is no medically valid single ranking that proves one doctor is the "best IVF doctor in Lahore" for every couple. The better choice is a qualified fertility specialist who investigates both partners, explains realistic treatment options, discusses age-related factors and risks, and gives a clear estimate of the total treatment cost.
+آئی وی ایف کے علاج کے دوران پیٹ میں شدید درد، سانس لینے میں دشواری یا زیادہ خون آنے کی صورت میں فوراً ہسپتال کی ایمرجنسی میں جائیں۔
 
-For couples where male-factor infertility may be involved, an experienced **[male infertility specialist in Lahore](https://www.kamranfertility.com/resources/male-infertility--treatment)** can be particularly important before deciding whether IVF or ICSI is appropriate.
+وقت لینے کے لیے واٹس ایپ کریں: +92 314 8432789
 
-## What Does an IVF Doctor Actually Do?
+## Quick answers
 
-An IVF doctor assesses the causes of infertility, decides whether IVF is suitable, plans treatment, monitors the ovarian response, and guides the couple through egg retrieval and embryo transfer when IVF is performed.
+| Your question | Short answer |
+| ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Who is the best IVF doctor in Lahore? | No official ranking exists. The right doctor depends on your diagnosis, age and needs. |
+| Is IVF the first step? | Not always. Many couples have other options. |
+| Should the husband be tested? | Yes, at the start. |
+| What does IVF cost? | [Our cost guide](/resources/ivf-treatment-cost-in-pakistan) estimates PKR 450,000–900,000 for a standard cycle. Confirm what is included. |
+| Is success guaranteed? | No. |
 
-IVF, or in vitro fertilization, is a form of assisted reproductive treatment. Eggs are collected from the ovaries and fertilized with sperm in a laboratory. An embryo is then transferred into the uterus.
+## When should you see a fertility doctor?
 
-However, IVF is not simply a procedure performed on the woman's eggs.
+**When Should You See a Fertility Doctor?**
 
-A proper fertility assessment may consider:
+![When Should You See a Fertility Doctor?](/assets/ivf-02-when-to-consult.jpg)
 
-* The woman's age and menstrual history
-* Ovulation and ovarian function
-* Ovarian reserve, meaning an estimate of the remaining egg supply
-* The condition of the uterus
-* Whether the fallopian tubes are open
-* Previous pregnancies or fertility treatments
-* The man's semen analysis
-* Sperm count, movement, and shape
-* Previous surgeries, infections, or reproductive conditions
-* Medical conditions that may affect pregnancy
+Doctors define infertility as no pregnancy after 12 months or more of regular unprotected intercourse. You do not always need to wait that long.
 
-WHO reports that infertility can arise from male factors, female factors, combined factors, or causes that remain unexplained.
+| Your situation | When to book |
+| --------------------------------------------------------------------------------------- | ------------------------------- |
+| Wife under 35, no known problem | After 12 months of trying |
+| Wife 35 or older | After 6 months |
+| Wife over 40 | As soon as you plan a pregnancy |
+| Irregular or absent periods, PCOS, endometriosis, pelvic surgery or infection, past TB | Now |
+| Abnormal semen report, testicular surgery or injury, erection or ejaculation difficulty | Now |
+| Repeated miscarriage, or before cancer treatment | Now |
 
-That is why a doctor should not recommend IVF simply because a couple has struggled to conceive.
+## Do you really need IVF?
 
-## How Should You Choose an IVF Doctor in Lahore?
+IVF (in vitro fertilisation), often called test tube baby treatment, means eggs are collected and fertilised with sperm in a laboratory, and an embryo is placed in the womb.
 
-The best IVF doctor for a particular couple is the doctor whose training, fertility experience, diagnostic approach, and treatment plan match that couple's medical needs.
+It may be advised for blocked or damaged tubes, significant male-factor infertility, some cases of endometriosis, older age or low egg reserve, or when other treatment has not worked.
 
-Before choosing a specialist, consider these points:
+Depending on your results, you may first be offered:
 
-### 1. Check medical qualifications
+- Medicines to help ovulation, for example in [PCOS and other ovulation problems](/services/fertility-treatment/ovulation-induction).
+- [IUI](/services/fertility-treatment/iui), where prepared sperm is placed in the womb. It needs at least one open tube and suitable sperm. See [IVF vs IUI](/resources/ivf-vs-iui).
+- [Treatment for male infertility](/services/fertility-treatment/male-infertility), such as correcting a hormone problem or, in selected men, surgery.
 
-Look for clearly stated medical qualifications and specialist training. A fertility doctor should be able to explain what area of reproductive medicine they practice.
+Ask one question: **“Why is IVF right for us now, and what happens if we wait or try something else?”** Waiting matters more as the wife gets older.
 
-For example, Dr. Kamran Saleem is listed as an MBBS doctor with a Diploma in Genitourinary Medicine and Venereology from Royal Liverpool University Hospital in the UK. His clinical work includes male infertility and reproductive health.
+## Which specialist does what?
 
-### 2. Look at the doctor's actual area of expertise
+**IVF Team: Who Does What?**
 
-Fertility medicine includes several specialties.
+![IVF Team: Who Does What?](/assets/ivf-03-team-roles.jpg)
 
-A woman with ovarian or uterine problems may need a reproductive gynecologist. A man with abnormal semen results may need an andrologist, a doctor focused on male reproductive health.
+| Professional | Main role |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Gynaecologist with fertility training, or reproductive endocrinologist | Female diagnosis, ovarian stimulation, egg collection, embryo transfer |
+| Andrologist or male fertility doctor | Male diagnosis and treatment |
+| Urologist | Surgical sperm retrieval and male reproductive surgery |
+| Clinical embryologist | Eggs, sperm, embryos and freezing in the laboratory |
+| Coordinating fertility doctor | Assessment, planning, counselling and follow-up |
 
-Some couples need both.
+One person may cover more than one role, but each procedure needs someone trained to do it. Before paying, ask for names.
 
-### 3. Ask how both partners are assessed
+### How to check a doctor’s qualifications
 
-Infertility should not automatically be treated as a woman's problem.
+- Search the doctor on the Pakistan Medical and Dental Council (PM&amp;DC) register.
+- Ask which postgraduate training relates to fertility, and where it was done.
+- Ask how often they manage cases like yours.
+- Read reviews for how patients were treated, but do not treat stars as proof of medical results.
 
-WHO identifies male infertility factors such as low or absent sperm, abnormal sperm shape, and reduced sperm movement. Female infertility can involve the ovaries, uterus, fallopian tubes, or hormonal system.
+## 12 questions to ask at your first consultation
 
-### 4. Ask what happens if IVF is not the first option
+**12 Questions to Ask an IVF Doctor**
 
-A good consultation should explain alternatives when they are medically appropriate.
+![12 Questions to Ask an IVF Doctor](/assets/ivf-04-questions-to-ask.jpg)
 
-Depending on the diagnosis, treatment may include ovulation treatment, surgery for certain conditions, intrauterine insemination, treatment of male infertility, IVF, or ICSI.
+Save this list on your phone and take it with you.
 
-ICSI, or intracytoplasmic sperm injection, involves injecting a single sperm directly into an egg. It is often considered when significant male-factor infertility or previous fertilization problems are present. You can read our guide to **[ICSI treatment in Lahore](https://www.kamranfertility.com/resources/icsi-treatment-in-lahore)** to understand when it may be considered.
+1. What is the likely cause of our difficulty?
+2. What tests do we each still need?
+3. Why IVF, and what are the alternatives?
+4. Do we need ICSI? Why?
+5. Who prescribes the injections and does the monitoring scans?
+6. Who collects the eggs and who transfers the embryo?
+7. Where is the laboratory, and who is the embryologist?
+8. What is your live birth rate for our age group, per started cycle?
+9. How many embryos would you transfer?
+10. What are the risks for us?
+11. What is the total cost, and what is not included?
+12. What happens if this cycle fails?
 
-### 5. Ask about the laboratory
+A good doctor will answer calmly and say “I don’t know yet” when that is the truth.
 
-The IVF laboratory is a major part of treatment.
+### Warning signs
 
-Ask where fertilization and embryo culture take place, how embryos are monitored, how sperm and eggs are handled, and what happens to suitable embryos that are not transferred immediately.
+- A guaranteed pregnancy, or a guaranteed boy or girl.
+- IVF advised before the husband has had a semen analysis.
+- No written cost estimate.
+- Pressure to pay a large package the same day.
+- No clear answer about who does the procedures or where.
+- Costly extras offered to everyone.
+- Any offer of donor sperm, donor eggs or surrogacy.
 
-A doctor alone does not determine the outcome of an IVF cycle. The laboratory, embryology team, clinical monitoring, and individual patient factors all matter.
+## Tests for both partners before IVF
 
-## Why Should Both Partners Be Assessed Before IVF?
+Infertility can come from the woman, the man, both, or remain unexplained. It is not “the wife’s problem” by default.
 
-Both partners should be assessed because infertility may result from male factors, female factors, a combination of both, or an unexplained cause.
+**For the wife:** history and periods, [hormone tests](/services/tests/female-fertility-hormone-test) such as AMH where indicated, pelvic ultrasound, and checks of the womb and tubes where needed. See [female fertility assessment](/services/assessment/female-fertility-assessment).
 
-A semen analysis is one of the basic investigations for male fertility. It assesses characteristics such as sperm concentration, movement, and morphology, meaning sperm shape.
+**For the husband:** history, examination and a [semen analysis](/services/tests/semen-analysis), with [hormone tests](/services/tests/male-fertility-hormone-test) or other tests where needed. See [male fertility assessment](/services/assessment/male-fertility-assessment).
 
-For the female partner, assessment may include medical history, ultrasound, ovulation assessment, and tests related to ovarian reserve or reproductive anatomy.
+**For both:** screening for hepatitis B, hepatitis C and HIV is a usual step before treatment. Ask about rubella immunity for the wife. She should also ask about starting folic acid; the usual dose is 400 micrograms daily, and some women need more.
 
-This approach can prevent an important problem: starting an expensive treatment without first identifying a potentially treatable cause.
+Bring all old reports, scans, prescriptions and operation notes. It can save you repeating tests.
 
-For example, if semen results show a significant male-factor problem, the fertility plan may need to address that finding before or alongside assisted reproduction.
+## Male infertility: what husbands should know
 
-This is particularly relevant when looking for the best male infertility specialist in Lahore. Male fertility deserves proper medical assessment rather than assumptions about sexual performance or masculinity.
+A man can feel completely healthy, with normal sexual life, and still have a low sperm count. A test is the only way to know.
 
-## When Is IVF Recommended?
+- Follow the laboratory’s instructions, usually 2 to 7 days without ejaculation before the sample.
+- One abnormal result is normally repeated, as counts vary.
+- Tell the doctor about testosterone injections or bodybuilding steroids. They can sharply reduce or stop sperm production. Do not take them while trying for a baby.
+- Tell the doctor about any herbal or unlabelled “strength” medicines.
+- Smoking, excess weight and alcohol can affect fertility.
+- No sperm in the sample (azoospermia) does not always mean the end. Some men have sperm that can be retrieved surgically.
 
-IVF may be recommended when other fertility treatments are unlikely to work, have failed, or when the underlying fertility problem makes IVF a reasonable option.
+Read more about [male infertility assessment and treatment](/services/fertility-treatment/male-infertility).
 
-Common situations can include:
+## IVF or ICSI?
 
-* Blocked or severely damaged fallopian tubes
-* Some cases of severe male-factor infertility
-* Certain cases of endometriosis
-* Some ovulation disorders when other treatment has not worked
-* Unexplained infertility after appropriate evaluation
-* Previous unsuccessful fertility treatment
-* Situations where IVF offers a reasonable treatment option based on age and fertility factors
+In standard IVF, many sperm are placed with each egg. In [ICSI](/services/fertility-treatment/icsi), one sperm is injected into one egg.
 
-The decision depends on the individual couple.
+ICSI is mainly used for significant sperm problems, surgically retrieved sperm, or earlier fertilisation failure. It is not automatically better for everyone. Our [ICSI guide](/resources/icsi-treatment-in-lahore) explains more.
 
-NICE guidance emphasizes that the chance of IVF success is influenced by factors including age and previous treatment history.
+## What happens in an IVF cycle?
 
-A fertility consultation should therefore answer a more useful question than "Can I do IVF?"
+**The IVF Process in 6 Steps**
 
-The better question is: **"Is IVF the most appropriate treatment for us, and why?"**
+![The IVF Process in 6 Steps](/assets/ivf-05-process-steps.jpg)
 
-## What Happens During an IVF Cycle?
+A cycle usually takes about four to six weeks from the first medicine to the pregnancy test, longer if embryos are frozen.
 
-A standard IVF cycle involves several stages, although the exact protocol differs between patients.
+1. **Assessment and plan.** Your results guide the medicines and dose.
+2. **Stimulation.** Daily injections for about 8 to 14 days, with scans.
+3. **Egg collection.** A short procedure with sedation, guided by ultrasound.
+4. **Fertilisation.** By IVF or ICSI in the laboratory.
+5. **Embryo transfer or freezing.** Extra good-quality embryos may be frozen for a later [frozen embryo transfer](/services/fertility-treatment/fet).
+6. **Blood pregnancy test.** Usually 10 to 14 days after transfer.
 
-### Step 1: Fertility assessment
+Not every egg is mature, fertilises or becomes an embryo. Long bed rest after transfer is not needed to improve results.
 
-The doctor reviews the couple's history and relevant test results.
+See the full process on our [IVF treatment page](/services/fertility-treatment/ivf).
 
-This stage helps determine whether IVF is suitable and what treatment approach may be needed.
+## How to judge the IVF laboratory
 
-### Step 2: Ovarian stimulation
+Your result depends on the laboratory as well as the doctor. Ask:
 
-Medicines are used to stimulate the ovaries so that several follicles can develop.
+- Where are fertilisation and embryo culture done?
+- What are the embryologist’s qualifications?
+- How are samples labelled and checked so they cannot be mixed up?
+- How are frozen embryos stored, and what happens during a power failure?
+- What is the yearly storage fee?
+- Will we get a written report on eggs, fertilisation and embryos?
 
-A follicle is a small fluid-filled structure in the ovary that can contain an egg.
+## How to compare IVF success rates
 
-The doctor monitors the response using ultrasound and, when appropriate, blood tests.
+**IVF Success Rates: What Was Counted?**
 
-### Step 3: Egg retrieval
+![IVF Success Rates: What Was Counted?](/assets/ivf-06-success-rates.jpg)
 
-When the follicles have developed appropriately, the eggs are collected using a procedure guided by ultrasound.
+“70% success” means nothing until you know what was counted.
 
-The retrieved eggs are then taken to the IVF laboratory.
+| Term | What it means |
+| ----------------------- | --------------------------------------------------------- |
+| Positive pregnancy test | A hormone rise. Some of these pregnancies end very early. |
+| Clinical pregnancy | A pregnancy seen on ultrasound. It can still miscarry. |
+| Live birth | A baby is born. This matters most to couples. |
 
-### Step 4: Fertilization
+Then ask: per embryo transfer or per started cycle? Which age group? Which year? How many patients? Fresh and frozen transfers together?
 
-The eggs are combined with sperm in the laboratory.
+Age of the wife when eggs are collected is one of the strongest factors. Egg reserve, sperm, embryo quality, the womb, diagnosis, weight and smoking also matter.
 
-In selected cases, ICSI may be used. The choice depends on the couple's fertility findings and the laboratory team's assessment.
+## IVF cost in Lahore
 
-### Step 5: Embryo development
+Our [IVF cost guide](/resources/ivf-treatment-cost-in-pakistan) gives these estimates for Pakistan in 2026. They are not a quotation.
 
-A fertilized egg can develop into an embryo.
+| Item | Estimated cost (PKR) |
+| ------------------------------------------------ | -------------------- |
+| Consultation | 5,000–15,000 |
+| Investigations | 20,000–80,000 |
+| Medicines | 80,000–250,000 |
+| Standard IVF cycle | 450,000–900,000 |
+| ICSI, freezing, frozen transfer, genetic testing | Usually extra |
 
-Some embryos may continue developing to the blastocyst stage, which is a later stage of embryo development.
+Do not simply add these rows. Some packages include medicines or tests and others do not.
 
-Not every retrieved egg becomes a usable embryo. This is one reason doctors should avoid promising that a particular number of embryos will result from treatment.
+Ask for a written estimate covering:
 
-### Step 6: Embryo transfer
+- Scans and blood tests during stimulation
+- Medicines, including those after transfer
+- Anaesthesia, egg collection and laboratory fees
+- ICSI and any surgical sperm retrieval
+- Freezing, yearly storage and later transfers
+- What you pay or get back if the cycle is cancelled
 
-A suitable embryo may be transferred into the uterus.
+Plan for the possibility of more than one transfer or cycle before you borrow money or sell anything.
 
-In other situations, embryos may be frozen for later use. A frozen embryo transfer means an embryo that was previously frozen is transferred during a later treatment cycle.
+## Risks you should discuss
 
-The exact approach depends on the patient's medical situation and the treatment plan.
+IVF is widely used, but it is not risk-free.
 
-## Is IVF 100% Successful?
+- **Ovarian hyperstimulation syndrome (OHSS):** the ovaries over-respond. PCOS and a high egg reserve raise the risk.
+- **Twins or more:** higher risk for mother and babies. Ask about transferring a single embryo.
+- **Egg collection:** bleeding, infection, rarely injury to nearby organs, and sedation risks.
+- **Pregnancy problems:** miscarriage or ectopic pregnancy (outside the womb) can occur.
+- **Stress:** waiting and uncertainty are hard. Ask for support.
 
-**No. IVF is not 100% successful.**
+**Go to a hospital emergency department immediately** for severe tummy pain, a fast-swelling abdomen, rapid weight gain, difficulty breathing, fainting, repeated vomiting, very little urine, heavy bleeding, fever, or a painful swollen leg. Tell them you are having IVF. Do not wait for a WhatsApp reply.
 
-The chance of achieving a pregnancy or live birth varies between individuals and treatment cycles. Age is one important factor, particularly because egg quantity and egg quality change with increasing age.
+## Is IVF allowed in Islam and in Pakistan?
 
-Other factors can include:
+In 2017 the Federal Shariat Court held that IVF is lawful when the sperm is the husband’s, the egg is the wife’s, and the wife carries the pregnancy. It ruled against donor sperm, donor eggs and surrogacy. For your personal religious questions, speak to a scholar you trust.
 
-* Ovarian reserve
-* Sperm quality
-* Embryo development
-* Uterine factors
-* Previous fertility treatment
-* Underlying medical conditions
-* The number and quality of embryos available
+## What if IVF has already failed?
 
-NICE states that IVF success is partly dependent on age and that success can decline with unsuccessful previous cycles.
+A failed cycle hurts. It does not tell you by itself that the next one will fail. Collect your records and ask:
 
-This is why a clinic should be careful with statements such as "guaranteed pregnancy" or a single success percentage presented without context.
+1. How many eggs were collected, and how many were mature?
+2. How many fertilised?
+3. How did the embryos develop, and on which day were they transferred or frozen?
+4. How thick was the womb lining?
+5. Are any embryos still frozen?
+6. What would you change, and why?
 
-A meaningful discussion should explain which outcome is being measured, for which age group, and whether the figure refers to pregnancy, clinical pregnancy, or live birth.
+Be cautious about expensive add-on tests or treatments without good evidence. You can request a [second opinion](/services/support).
 
-## How Much Does IVF Cost in Lahore, Pakistan?
+## Consulting Dr. Kamran Saleem in Lahore
 
-There is no single IVF treatment cost in Lahore that applies to every patient.
+1. Kamran Saleem completed his MBBS in 1988 and a Diploma in Genito-Urinary Medicine and Venereology at the University of Liverpool, UK, in 1998. He has 25 years of experience in reproductive health and fertility, with a focus on male infertility.
 
-The final cost depends on the treatment plan, medicines, laboratory work, procedures, embryo freezing, additional techniques, and whether another cycle becomes necessary.
+His role includes assessing couples, planning treatment and coordinating IUI, IVF and ICSI. Some stages involve partner laboratories. Before you begin, ask who will perform your egg collection and embryo transfer, and where. His diploma is in genito-urinary medicine; it is not a specialist gynaecology or embryology qualification.
 
-A patient's total IVF expenses may include:
+See [Dr. Kamran’s profile and certificate](/dr-kamran-saleem).
 
-| Cost component | What it may cover |
-| --- | --- |
-| Initial consultation | Fertility history and treatment planning |
-| Diagnostic testing | Blood tests, ultrasound, semen analysis and other investigations |
-| Ovarian stimulation | Medicines and monitoring |
-| Egg retrieval | Procedure and clinical costs |
-| Laboratory work | Egg fertilization and embryo culture |
-| ICSI | Additional laboratory procedure when medically indicated |
-| Embryo transfer | Transfer of an embryo into the uterus |
-| Embryo freezing | Storage and freezing of suitable embryos |
-| Frozen embryo transfer | Treatment for a later transfer |
-| Additional medication | Medicines required during different stages |
+**Consultation locations**
 
-Medication costs can also form a substantial part of treatment expenses.
+**IVF Consultation Locations in Lahore**
 
-WHO identifies the high cost of fertility treatment and limited financial coverage as important barriers to fertility care, particularly in low- and middle-income countries.
+![IVF Consultation Locations in Lahore](/assets/ivf-07-clinic-locations.jpg)
 
-For that reason, ask the clinic for a written estimate of the expected total cost, rather than asking only for the advertised IVF package price.
+- [Rasheed Hospital, DHA](/locations/dha-lahore)
+- [TAMC, M.M. Alam Road, Gulberg](/locations/mm-alam-road-lahore)
+- [Shahnaz Hospital, Shalamar Link Road](/locations/shalamar-lahore)
 
-Also ask which services are included and which are billed separately. You can read our detailed guide to **[IVF treatment cost in Pakistan](https://www.kamranfertility.com/resources/ivf-treatment-cost-in-pakistan)** to understand the factors that can change the overall cost.
+Clinic days differ by location, so confirm your time before travelling. If you are coming from outside Lahore, ask which visits must be in person and how long to stay.
 
-## What Risks Should Couples Discuss Before IVF?
+[**Message us on WhatsApp: +92 314 8432789**](https://wa.me/923148432789)
 
-IVF is an established medical treatment, but it is not risk-free.
+Preparing for a visit? Read [what happens at an IVF consultation](/resources/ivf-consultation-in-lahore).
 
-One recognized complication is ovarian hyperstimulation syndrome (OHSS). This occurs when the ovaries respond too strongly to stimulation medicines. Severe cases can cause significant fluid shifts and require medical treatment.
+## Frequently asked questions
 
-Doctors can assess individual risk and adjust treatment strategies when appropriate.
+### Can IVF work on the first attempt?
 
-Other considerations include:
+Yes, it can, but nobody can promise it. Many couples need more than one embryo transfer.
 
-* Side effects from fertility medicines
-* Bleeding or infection related to procedures
-* Multiple pregnancy when more than one embryo is transferred
-* Pregnancy complications
-* Emotional and financial stress
-* The possibility that an IVF cycle does not produce a transferable embryo
+### Is IVF painful?
 
-ASRM describes IVF as a well-established treatment while also emphasizing that appropriate monitoring is important for managing treatment-related risks.
+Injections may sting or bruise. Egg collection is done with sedation, and cramping afterwards is common. Embryo transfer is usually painless.
 
-Your doctor should explain the relevant risks before treatment rather than after a complication occurs.
+### Is a test tube baby a normal pregnancy?
 
-## What Should You Ask an IVF Doctor at Your First Consultation?
+The baby grows in the mother’s womb, not in a tube. You will still need regular antenatal care.
 
-A first consultation is a good time to ask direct questions.
+### Can we choose a boy or girl?
 
-Consider asking:
+Do not choose a clinic on such promises. Sex selection for family preference raises serious ethical, legal and religious concerns.
 
-1. What do you think is causing our infertility?
-2. Do both partners need testing?
-3. Is IVF actually appropriate for us now?
-4. Could another treatment work before IVF?
-5. Would ICSI be medically useful in our situation?
-6. What factors could affect our chances of success?
-7. What are the main risks for me?
-8. How many appointments and monitoring visits should we expect?
-9. What is included in the quoted IVF cost?
-10. What additional costs could arise?
-11. What happens to suitable embryos that are not transferred?
-12. What happens if the first cycle does not work?
+### Can a woman with blocked tubes get pregnant?
 
-A clear doctor should be able to explain the reasoning behind the treatment plan.
+IVF bypasses the tubes, so it is a common option. Some damaged, fluid-filled tubes need treatment first.
 
-You do not need a complicated medical explanation. You need to understand what is being recommended and why.
+### Can we keep our treatment private?
 
-### What makes a fertility consultation different from simply booking IVF?
+You can ask the clinic who can see your records, and which phone number it may call or message.
 
-A fertility consultation begins with diagnosis and treatment planning rather than a procedure.
+## Before you decide
 
-That distinction can save couples unnecessary expense.
-
-For example, a semen analysis may reveal a male-factor problem that changes the treatment approach. A scan may identify a uterine problem that needs attention. A history of irregular ovulation may lead the doctor to consider another treatment before IVF.
-
-This is why an experienced male infertility specialist in Lahore can be an important part of fertility care when semen or male reproductive health is a concern.
-
-At Kamran Fertility Clinic in Lahore, Dr. Kamran Saleem's professional profile identifies him as an andrologist with a particular interest in male infertility.
-
-The right treatment should follow the medical findings, not the other way around.
-
-## Common IVF Myths and Facts
-
-| Myth | Fact |
-| --- | --- |
-| IVF guarantees pregnancy. | IVF can help some couples conceive, but it is not guaranteed to result in pregnancy or live birth. |
-| Infertility is usually a woman's problem. | Infertility can involve male factors, female factors, both partners, or remain unexplained. |
-| More eggs always mean a better outcome. | The number of eggs retrieved is only one part of IVF. Egg and embryo quality and other factors also matter. |
-| IVF always means fresh embryo transfer. | Some embryos can be frozen and transferred later when appropriate. |
-| ICSI is required for every IVF cycle. | ICSI is an additional technique used when there is a medical reason for it. |
-| A high clinic success rate guarantees my result. | Individual outcomes vary. Age, diagnosis, embryo development, and other factors affect results. |
-| Men do not need fertility testing. | Male-factor infertility is common enough that semen evaluation is an important part of many fertility assessments. |
-
-## When Should You Seek a Fertility Specialist?
-
-You should consider a fertility consultation when pregnancy has not occurred after a period of regular unprotected intercourse, or earlier when there is a known fertility concern.
-
-Earlier evaluation can also make sense when there is a history of:
-
-* Irregular or absent periods
-* Known ovarian or uterine problems
-* Previous pelvic surgery
-* Blocked fallopian tubes
-* Endometriosis
-* Previous chemotherapy or other treatments that may affect fertility
-* Previous fertility treatment
-* Abnormal semen results
-* Testicular problems or previous reproductive surgery
-
-WHO defines infertility as failure to achieve pregnancy after 12 months or more of regular unprotected sexual intercourse.
-
-Age also matters. Fertility changes over time, so couples should not assume that waiting several additional years will have no effect on treatment options.
-
-## Frequently Asked Questions
-
-### Who is the best IVF doctor in Lahore?
-
-There is no universal medical ranking that identifies one doctor as the best for every couple. The right specialist depends on the cause of infertility, the woman's age and reproductive health, the man's fertility status, previous treatment, and the clinic's fertility services.
-
-### How much does IVF cost in Lahore, Pakistan?
-
-IVF costs vary because treatment may include consultations, testing, medicines, egg retrieval, laboratory procedures, embryo transfer, freezing, and later frozen embryo transfer. Ask for a complete written estimate and confirm which services are included.
-
-### Is IVF 100% successful?
-
-No. IVF does not guarantee pregnancy or live birth. Success depends on factors such as age, egg and sperm factors, embryo development, the uterus, previous treatment, and the underlying cause of infertility.
-
-### Which hospital is the best for IVF?
-
-The best facility is not necessarily the one making the strongest advertising claims. Look for qualified fertility doctors, appropriate diagnostic services, a reliable embryology laboratory, clear treatment protocols, proper monitoring, and transparent costs.
-
-### Is male infertility important when considering IVF?
-
-Yes. Male factors can contribute to infertility and may change the treatment plan. A semen analysis evaluates important sperm characteristics, and some couples may need an andrologist or male infertility specialist as part of their fertility care.
-
-### Does every IVF patient need ICSI?
-
-No. ICSI is not automatically required for every IVF cycle. It involves injecting a single sperm into an egg and may be recommended when specific male-factor or fertilization concerns exist.
-
-### Does IVF always involve a fresh embryo transfer?
-
-No. Suitable embryos can sometimes be frozen for later transfer. A frozen embryo transfer uses an embryo that was preserved during an earlier IVF cycle.
-
-### Can IVF fail even when embryos are available?
-
-Yes. Having an embryo available does not guarantee implantation or pregnancy. Embryo factors, uterine factors, age, and other biological factors can influence the outcome.
-
-### Is IVF safe?
-
-IVF is an established medical treatment, but it has potential risks. These include medication-related complications such as OHSS and risks associated with fertility procedures and pregnancy. Appropriate monitoring helps doctors identify and manage these risks.
-
-### Should men see a specialist before IVF?
-
-When male-factor infertility is suspected, an assessment by a doctor experienced in male reproductive health can be valuable. Dr. Kamran Saleem is an andrologist in Lahore with qualifications in genitourinary medicine and venereology and a clinical interest in male infertility.
-
-## Choosing the Right IVF Doctor in Lahore: The Practical Approach
-
-The strongest fertility decision is not always the one that leads directly to IVF.
-
-Start with a proper assessment of both partners. Understand the likely cause of infertility. Ask what treatments are available, why one option is being recommended, what it costs, and what the realistic risks and outcomes are.
-
-If male-factor infertility may be involved, make sure the man's fertility is evaluated properly rather than assuming the problem lies with the woman.
-
-For patients seeking fertility and male reproductive health assessment in Lahore, Dr. Kamran Saleem at Kamran Fertility Clinic, Lahore, provides consultation based on his medical training in genitourinary medicine and venereology and his clinical focus on male infertility.
-
-Medical information on this page is general and cannot replace an individual fertility consultation. Your treatment plan should be based on your medical history, examination, investigations, and reproductive goals.
-
-If you want to discuss your fertility concerns, you can contact the clinic through WhatsApp for an initial conversation, with no obligation to book treatment.
+Take your time to understand the reason, the team, the realistic chance and the full cost. It is reasonable to ask again, ask for it in writing, or get a second opinion
